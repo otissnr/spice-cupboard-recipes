@@ -5205,6 +5205,652 @@
         "Reduce heat to low and simmer uncovered for 18–20 minutes, stirring occasionally, until the sauce thickens and the chicken is tender and cooked through.",
         "Stir through the remaining 20 g butter until melted and glossy, taste to adjust seasoning, and serve hot with steamed basmati rice."
       ]
+    },
+    {
+      "id": "in-02",
+      "title": "Chicken Tikka Masala",
+      "cuisine": "Indian",
+      "prepTime": "20 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Paprika",
+        "Chili powder",
+        "Ground cumin",
+        "Ground coriander",
+        "Turmeric",
+        "Cinnamon",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Medium mixing bowl",
+        "Large deep frying pan or heavy-based saucepan",
+        "Saucepan for rice",
+        "Wooden spoon",
+        "Chef's knife",
+        "Chopping board"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, cut into bite-sized chunks",
+          "amount": 750,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Plain full-fat Greek yoghurt",
+          "amount": 150,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 4,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Thickened (heavy) cream",
+          "amount": 150,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable or olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Butter",
+          "amount": 20,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Basmati rice (to serve)",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "In a bowl, whisk Greek yoghurt, half the minced garlic, 1 tsp cumin, 1 tsp coriander, 1 tsp paprika, 1 tsp ginger, 0.5 tsp turmeric, 0.5 tsp salt, and black pepper. Toss chicken chunks in the marinade and rest for 15–20 minutes.",
+        "Heat 1 tbsp oil in a large frying pan over medium-high heat. Sear chicken chunks in batches for 3–4 minutes until browned on the edges; transfer to a plate.",
+        "In the same pan, add remaining oil and butter, then sauté diced onion for 5 minutes until soft and golden.",
+        "Stir in remaining garlic, remaining ginger, remaining cumin, coriander, paprika, chili powder, and cinnamon for 45 seconds until fragrant.",
+        "Add tomato paste and crushed tomatoes; simmer for 10 minutes until slightly thickened.",
+        "Stir in cream and remaining salt, return chicken to the pan, and simmer gently for 6–8 minutes until cooked through. Serve with steamed basmati rice."
+      ]
+    },
+    {
+      "id": "in-03",
+      "title": "Chana Masala (Spiced Chickpea Curry)",
+      "cuisine": "Indian",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Chili powder",
+        "Cayenne pepper / chili flakes",
+        "Ground cumin",
+        "Ground coriander",
+        "Turmeric",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Large deep frying pan or saucepan",
+        "Wooden spoon",
+        "Chef's knife",
+        "Chopping board"
+      ],
+      "ingredients": [
+        {
+          "name": "Canned chickpeas, drained and rinsed",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Vegetable or olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili powder",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat oil in a large deep frying pan or saucepan over medium heat. Sauté diced onion for 6 minutes until soft and lightly browned.",
+        "Add minced garlic, ground ginger, cumin, coriander, turmeric, chili powder, and chili flakes; stir for 1 minute until fragrant.",
+        "Pour in crushed tomatoes, salt, and black pepper, and simmer for 6 minutes until thickened.",
+        "Stir in drained chickpeas, mashing a few lightly with the back of a spoon to thicken the sauce. Simmer uncovered for 10 minutes.",
+        "Remove from heat, stir in fresh lemon juice, and serve with rice or flatbread."
+      ]
+    },
+    {
+      "id": "in-04",
+      "title": "Palak Paneer (Spiced Spinach with Paneer)",
+      "cuisine": "Indian",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Ground cumin",
+        "Ground coriander",
+        "Turmeric",
+        "Ground ginger",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large saucepan",
+        "Large frying pan",
+        "Stick blender or jug blender",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Fresh baby spinach",
+          "amount": 400,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Paneer cheese, cut into 2cm cubes",
+          "amount": 250,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Thickened (heavy) cream",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Butter or ghee",
+          "amount": 20,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable or olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Bring a large saucepan of lightly salted water to a boil, add spinach in batches for 1–2 minutes until wilted, then drain and blend until smooth with 2 tbsp water.",
+        "Heat 1 tbsp oil in a frying pan over medium heat and pan-fry paneer cubes for 2–3 minutes per side until lightly golden; transfer to a plate.",
+        "In the same pan, add remaining oil and butter, then sauté diced onion for 5 minutes until soft.",
+        "Stir in garlic, ground ginger, cumin, coriander, turmeric, and chili flakes for 45 seconds.",
+        "Pour in the blended spinach, salt, and black pepper, and simmer gently for 5 minutes.",
+        "Stir in cream and paneer cubes, warm through for 2 minutes, and serve hot."
+      ]
+    },
+    {
+      "id": "in-05",
+      "title": "Spiced Vegetable Biryani",
+      "cuisine": "Indian",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Bay leaves",
+        "Ground cumin",
+        "Ground coriander",
+        "Turmeric",
+        "Cinnamon",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Large heavy-based saucepan or Dutch oven with lid",
+        "Saucepan or bowl for rice",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Basmati rice, rinsed and drained",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Mixed vegetables (cauliflower florets, diced carrot, peas, diced potato)",
+          "amount": 500,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Plain full-fat Greek yoghurt",
+          "amount": 100,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, thinly sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Vegetable or chicken stock",
+          "amount": 550,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive or vegetable oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Butter",
+          "amount": 20,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 2,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat oil in a large heavy-based saucepan over medium heat. Sauté sliced onion for 6 minutes until golden.",
+        "Add garlic, ginger, cumin, coriander, turmeric, cinnamon, and bay leaves; stir for 45 seconds until aromatic.",
+        "Add mixed vegetables and yoghurt, stirring for 3 minutes until coated.",
+        "Stir in rinsed basmati rice, stock, salt, and black pepper, then bring to a boil.",
+        "Cover with a tight lid, reduce heat to very low, and cook for 15–18 minutes until liquid is absorbed and rice is tender. Dot with butter, rest 5 minutes, and fluff gently before serving."
+      ]
+    },
+    {
+      "id": "in-06",
+      "title": "Dal Tadka (Spiced Yellow Lentil Curry)",
+      "cuisine": "Indian",
+      "prepTime": "10 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Chili powder",
+        "Cayenne pepper / chili flakes",
+        "Ground cumin",
+        "Ground coriander",
+        "Turmeric",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Medium saucepan",
+        "Small frying pan",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Red or yellow split lentils, rinsed",
+          "amount": 250,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable or chicken stock",
+          "amount": 750,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 200,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Butter or ghee",
+          "amount": 25,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive or vegetable oil",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Combine rinsed lentils, stock, and turmeric in a medium saucepan. Bring to a boil, reduce heat, and simmer uncovered for 15–18 minutes until soft and creamy.",
+        "In a small frying pan, heat oil and butter over medium heat; sauté diced onion for 5 minutes until soft.",
+        "Add garlic, ginger, cumin, coriander, chili powder, and chili flakes; cook for 45 seconds until fragrant.",
+        "Stir in crushed tomatoes and simmer for 3 minutes, then pour the spiced mixture and tomatoes into the cooked lentils.",
+        "Season with salt and black pepper, simmer gently for 3 minutes to combine, and serve hot with rice or flatbread."
+      ]
     }
   ]
 }
+```[cite: 8]
