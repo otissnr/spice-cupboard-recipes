@@ -5058,6 +5058,153 @@
         "Fold through sliced red onion, spring onions, and fresh herbs.",
         "Serve warm spooned into crisp cos lettuce cups alongside steamed jasmine rice."
       ]
+    },
+    {
+      "id": "in-01",
+      "title": "Butter Chicken (Murgh Makhani)",
+      "cuisine": "Indian",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Garlic",
+        "Ground ginger",
+        "Turmeric",
+        "Ground cumin",
+        "Ground coriander",
+        "Chili powder",
+        "Cinnamon",
+        "Salt",
+        "Black pepper"
+      ],
+      "equipment": [
+        "Medium mixing bowl",
+        "Large deep frying pan or heavy-based saucepan",
+        "Saucepan for rice",
+        "Wooden spoon",
+        "Chef's knife",
+        "Chopping board",
+        "Measuring spoons and jug"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, cut into bite-sized pieces",
+          "amount": 750,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Plain full-fat Greek yoghurt",
+          "amount": 125,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground turmeric",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cinnamon",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Unsalted butter",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable or neutral cooking oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato passata",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Thickened (heavy) cream",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "White sugar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Basmati rice (to serve)",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        }
+      ],
+      "steps": [
+        "In a medium bowl, mix the Greek yoghurt, lemon juice, minced garlic, ground ginger, turmeric, ground cumin, ground coriander, chili powder, ground cinnamon, black pepper, and half the salt.",
+        "Add the diced chicken thigh fillets, toss well to coat, cover, and marinate in the fridge for at least 30 minutes (or up to overnight).",
+        "Meanwhile, rinse the basmati rice and cook in a saucepan according to packet instructions until fluffy.",
+        "Heat the vegetable oil and half the butter (20 g) in a large deep frying pan over high heat. Add the marinated chicken in batches and cook for 3–4 minutes until sealed and lightly coloured on the outside (reserving any marinade left in the bowl).",
+        "Pour in the tomato passata, thickened cream, sugar, remaining salt, and any leftover marinade. Stir well and bring to a gentle simmer.",
+        "Reduce heat to low and simmer uncovered for 18–20 minutes, stirring occasionally, until the sauce thickens and the chicken is tender and cooked through.",
+        "Stir through the remaining 20 g butter until melted and glossy, taste to adjust seasoning, and serve hot with steamed basmati rice."
+      ]
     }
   ]
 }
