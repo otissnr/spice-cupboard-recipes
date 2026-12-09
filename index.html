@@ -547,6 +547,51 @@
       padding-left: 0.25rem;
     }
 
+    /* Spice Checklist Modal */
+    .spice-checklist {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.5rem 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .spice-check-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      padding: 0.55rem 0.7rem;
+      background: var(--surface-alt);
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .spice-check-top {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .spice-check-top input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .spice-check-row.checked .spice-name {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .spice-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding-left: 1.65rem;
+    }
+
     @media (max-width: 960px) {
       .container {
         grid-template-columns: 1fr;
@@ -587,6 +632,9 @@
         grid-template-columns: 1fr;
         gap: 0.85rem;
       }
+      .spice-checklist {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media print {
@@ -614,9 +662,10 @@
       <p id="subtitleCount">Italian, Greek, Australian &amp; Thai meals &bull; 100% Metric</p>
     </div>
     <div class="header-actions">
+      <button type="button" class="btn" id="openSpicesBtn">18 Pantry Spices</button>
       <a href="editor.html" class="btn">Edit / Add Recipes</a>
-      <button class="btn" id="copyListBtn">Copy List</button>
-      <button class="btn btn-primary" onclick="window.print()">Print List</button>
+      <button type="button" class="btn" id="copyListBtn">Copy List</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Print List</button>
     </div>
   </header>
 
@@ -633,14 +682,14 @@
       <div class="controls">
         <div class="search-row">
           <input type="search" id="searchInput" class="search-input" placeholder="Search recipes, ingredients, or spices..." enterkeyhint="search" />
-          <button class="btn" id="resetFiltersBtn">Reset</button>
+          <button type="button" class="btn" id="resetFiltersBtn">Reset</button>
         </div>
         <div class="pills" id="cuisinePills">
-          <button class="pill active" data-cuisine="All">All</button>
-          <button class="pill" data-cuisine="Italian">Italian</button>
-          <button class="pill" data-cuisine="Greek">Greek</button>
-          <button class="pill" data-cuisine="Australian">Australian</button>
-          <button class="pill" data-cuisine="Thai">Thai</button>
+          <button type="button" class="pill active" data-cuisine="All">All</button>
+          <button type="button" class="pill" data-cuisine="Italian">Italian</button>
+          <button type="button" class="pill" data-cuisine="Greek">Greek</button>
+          <button type="button" class="pill" data-cuisine="Australian">Australian</button>
+          <button type="button" class="pill" data-cuisine="Thai">Thai</button>
         </div>
         <div class="pills" id="spicePills"></div>
       </div>
@@ -651,7 +700,7 @@
     <aside class="sidebar" id="grocerySidebar">
       <div class="sidebar-header">
         <h2>Grocery List (<span id="selectedCount">0</span> meals)</h2>
-        <button class="btn btn-sm" id="clearPlanBtn">Clear</button>
+        <button type="button" class="btn btn-sm" id="clearPlanBtn">Clear</button>
       </div>
 
       <div class="selected-recipes-box" id="selectedRecipesBox"></div>
@@ -668,6 +717,31 @@
     <span>View List &darr;</span>
   </div>
 
+  <!-- 18 Pantry Spices Modal -->
+  <div class="modal-backdrop" id="spicesModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="spicesModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="badge">Spice Cupboard Checklist</span>
+          <h2 id="spicesModalTitle">18 Pantry Spices &amp; Herbs</h2>
+          <div class="time-tag" style="margin-top:0.35rem;">Tick off spices your daughter already has in the cupboard.</div>
+        </div>
+        <button type="button" class="close-btn" id="closeSpicesModalBtn" aria-label="Close">&times;</button>
+      </div>
+
+      <div id="spicesChecklistContainer" class="spice-checklist"></div>
+
+      <div style="margin-top:1.5rem; display:flex; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" id="resetSpicesCheckBtn">Uncheck All</button>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+          <button type="button" class="btn" id="copySpicesBtn">Copy 18 Spices</button>
+          <button type="button" class="btn btn-primary" id="closeSpicesFooterBtn">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recipe Detail Modal -->
   <div class="modal-backdrop" id="recipeModal">
     <div class="modal" role="dialog" aria-modal="true">
       <div class="modal-header">
@@ -676,7 +750,7 @@
           <h2 id="modalTitle"></h2>
           <div class="time-tag" id="modalTimes" style="margin-top:0.35rem;"></div>
         </div>
-        <button class="close-btn" id="closeModalBtn" aria-label="Close">&times;</button>
+        <button type="button" class="close-btn" id="closeModalBtn" aria-label="Close">&times;</button>
       </div>
 
       <div class="modal-scaler">
@@ -706,17 +780,39 @@
       </div>
 
       <div style="margin-top:1.5rem; display:flex; justify-content:flex-end; gap:0.75rem; flex-wrap:wrap;">
-        <button class="btn" id="modalCloseFooterBtn">Close</button>
-        <button class="btn btn-primary" id="modalTogglePlanBtn">+ Add to Grocery List</button>
+        <button type="button" class="btn" id="modalCloseFooterBtn">Close</button>
+        <button type="button" class="btn btn-primary" id="modalTogglePlanBtn">+ Add to Grocery List</button>
       </div>
     </div>
   </div>
 
   <script>
+    const PANTRY_SPICES_18 = [
+      { name: "Garlic (fresh or granulated)", note: "Italian, Greek, Australian & Thai" },
+      { name: "Black pepper", note: "Everyday seasoning across all cuisines" },
+      { name: "Dried oregano", note: "Italian sauces & Greek dishes" },
+      { name: "Paprika (sweet or smoked)", note: "Australian roasts, Italian & Greek" },
+      { name: "Ground cumin", note: "Greek, Thai & Australian dishes" },
+      { name: "Turmeric (ground)", note: "Thai curries, rice & marinades" },
+      { name: "Cinnamon (ground or sticks)", note: "Greek braises & spiced sauces" },
+      { name: "Ground ginger", note: "Thai stir-fries, curries & marinades" },
+      { name: "Coriander (ground)", note: "Thai curries & Greek marinades" },
+      { name: "Dried thyme", note: "Australian stews & Mediterranean roasts" },
+      { name: "Bay leaves (dried)", note: "Italian ragùs & Greek/Australian braises" },
+      { name: "Chili powder", note: "Thai curries & spicy dishes" },
+      { name: "Chili flakes (crushed red pepper)", note: "Italian pastas & quick heat" },
+      { name: "Fennel seeds", note: "Italian pork, sausage & sauces" },
+      { name: "Dried rosemary", note: "Australian lamb/roasts & Italian bakes" },
+      { name: "Nutmeg (ground)", note: "Italian béchamel & Greek moussaka sauce" },
+      { name: "Allspice (ground)", note: "Greek stews & spiced meats" },
+      { name: "Cloves (ground or whole)", note: "Greek tomato braises & warm blends" }
+    ];
+
     let allRecipes = [];
     let spiceCupboard = [];
     let selectedRecipeIds = new Set(JSON.parse(localStorage.getItem("selectedRecipes") || "[]"));
     let checkedGroceryKeys = new Set(JSON.parse(localStorage.getItem("checkedGroceries") || "[]"));
+    let checkedPantrySpices = new Set(JSON.parse(localStorage.getItem("checkedPantrySpices") || "[]"));
     let activeCuisine = "All";
     let activeSpice = null;
     let searchQuery = "";
@@ -833,7 +929,7 @@
         "Dried thyme", "Bay leaves", "Chili powder"
       ];
       spicePills.innerHTML = keySpices.map(sp => `
-        <button class="pill ${activeSpice === sp ? "active" : ""}" data-spice="${escapeAttr(sp)}">${escapeHtml(sp)}</button>
+        <button type="button" class="pill ${activeSpice === sp ? "active" : ""}" data-spice="${escapeAttr(sp)}">${escapeHtml(sp)}</button>
       `).join("");
 
       spicePills.querySelectorAll(".pill").forEach(btn => {
@@ -879,8 +975,8 @@
               </div>
             </div>
             <div class="card-actions">
-              <button class="btn" onclick="openModal('${escapeAttr(r.id)}')">View Recipe</button>
-              <button class="btn ${isSelected ? "btn-primary" : ""}" onclick="toggleRecipe('${escapeAttr(r.id)}')">
+              <button type="button" class="btn" onclick="openModal('${escapeAttr(r.id)}')">View Recipe</button>
+              <button type="button" class="btn ${isSelected ? "btn-primary" : ""}" onclick="toggleRecipe('${escapeAttr(r.id)}')">
                 ${isSelected ? "✓ Added" : "+ Add to List"}
               </button>
             </div>
@@ -927,7 +1023,7 @@
       selectedBox.innerHTML = selectedRecipes.map(r => `
         <div class="selected-chip">
           <span onclick="openModal('${escapeAttr(r.id)}')" style="cursor:pointer;">${escapeHtml(r.title)}</span>
-          <button onclick="toggleRecipe('${escapeAttr(r.id)}')" title="Remove">&times;</button>
+          <button type="button" onclick="toggleRecipe('${escapeAttr(r.id)}')" title="Remove">&times;</button>
         </div>
       `).join("");
 
@@ -1007,6 +1103,71 @@
       localStorage.setItem("checkedGroceries", JSON.stringify([...checkedGroceryKeys]));
       renderGrocerySidebar();
     }
+
+    /* 18 Pantry Spices Modal Logic */
+    function renderSpicesChecklist() {
+      const container = document.getElementById("spicesChecklistContainer");
+      container.innerHTML = PANTRY_SPICES_18.map((sp, index) => {
+        const isChecked = checkedPantrySpices.has(sp.name);
+        return `
+          <label class="spice-check-row ${isChecked ? "checked" : ""}">
+            <span class="spice-check-top">
+              <input type="checkbox" ${isChecked ? "checked" : ""} onchange="togglePantrySpice('${encodeURIComponent(sp.name)}')" />
+              <span class="spice-name">${index + 1}. ${escapeHtml(sp.name)}</span>
+            </span>
+            <span class="spice-note">${escapeHtml(sp.note)}</span>
+          </label>
+        `;
+      }).join("");
+    }
+
+    function togglePantrySpice(encodedName) {
+      const name = decodeURIComponent(encodedName);
+      if (checkedPantrySpices.has(name)) {
+        checkedPantrySpices.delete(name);
+      } else {
+        checkedPantrySpices.add(name);
+      }
+      localStorage.setItem("checkedPantrySpices", JSON.stringify([...checkedPantrySpices]));
+      renderSpicesChecklist();
+    }
+
+    function openSpicesModal() {
+      renderSpicesChecklist();
+      document.getElementById("spicesModal").classList.add("open");
+    }
+
+    function closeSpicesModal() {
+      document.getElementById("spicesModal").classList.remove("open");
+    }
+
+    document.getElementById("openSpicesBtn").addEventListener("click", openSpicesModal);
+    document.getElementById("closeSpicesModalBtn").addEventListener("click", closeSpicesModal);
+    document.getElementById("closeSpicesFooterBtn").addEventListener("click", closeSpicesModal);
+    document.getElementById("spicesModal").addEventListener("click", (e) => {
+      if (e.target.id === "spicesModal") closeSpicesModal();
+    });
+
+    document.getElementById("resetSpicesCheckBtn").addEventListener("click", () => {
+      checkedPantrySpices.clear();
+      localStorage.removeItem("checkedPantrySpices");
+      renderSpicesChecklist();
+    });
+
+    document.getElementById("copySpicesBtn").addEventListener("click", async () => {
+      const lines = [
+        "18 PANTRY SPICES & HERBS (SPICE CUPBOARD KITCHEN):",
+        ...PANTRY_SPICES_18.map((sp, i) => `${i + 1}. ${sp.name} — ${sp.note}`)
+      ];
+      try {
+        await navigator.clipboard.writeText(lines.join("\n"));
+        const btn = document.getElementById("copySpicesBtn");
+        btn.textContent = "Copied!";
+        setTimeout(() => (btn.textContent = "Copy 18 Spices"), 2000);
+      } catch {
+        alert("Copy failed — you can read or screenshot the list on screen.");
+      }
+    });
 
     function openModal(id) {
       const recipe = allRecipes.find(r => r.id === id);
