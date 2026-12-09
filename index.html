@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Spice Kitchen" />
+  <title>Spice Cupboard Kitchen — Weekly Planner & Grocery List</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-alt: #f1efe9;
+      --text: #1f2421;
+      --text-muted: #5c6660;
+      --accent: #2d6a4f;
+      --accent-hover: #1b4332;
+      --accent-soft: #d8f3dc;
+      --warm: #b5651d;
+      --warm-soft: #faedcd;
+      --border: #e2dfd7;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      --radius: 12px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(45, 106, 79, 0.14);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: var(--safe-bottom);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: calc(1rem + var(--safe-top)) calc(1.5rem + var(--safe-right)) 1rem calc(1.5rem + var(--safe-left));
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      color: var(--accent-hover);
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 0.15rem 0 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 0.55rem 0.95rem;
+      min-height: 44px;
+      border-radius: 9px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: all 0.15s ease;
+      text-decoration: none;
+      touch-action: manipulation;
+    }
+
+    .btn:hover { background: #e6e3da; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0.4rem 0.75rem;
+      font-size: 0.85rem;
+    }
+
+    .file-banner {
+      background: #fff8e6;
+      border-bottom: 1px solid #f0dca8;
+      padding: 0.75rem calc(1.5rem + var(--safe-right)) 0.75rem calc(1.5rem + var(--safe-left));
+      font-size: 0.88rem;
+      color: #6b4e09;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .file-banner.visible { display: flex; }
+    .file-banner input[type="file"] { display: none; }
+
+    /* Main Layout */
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 1.25rem calc(1.5rem + var(--safe-right)) 5.5rem calc(1.5rem + var(--safe-left));
+      display: grid;
+      grid-template-columns: 1fr 390px;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    /* Controls Bar */
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      padding: 0.65rem 0.9rem;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 16px; /* Prevents iOS Safari auto-zoom on focus */
+      background: var(--bg);
+      color: var(--text);
+    }
+    .search-input:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+      background: #fff;
+    }
+
+    .pills {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      padding: 0.42rem 0.85rem;
+      min-height: 36px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+      touch-action: manipulation;
+    }
+    .pill:hover { border-color: var(--accent); color: var(--accent); }
+    .pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    /* Recipe Grid */
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+    .card.selected {
+      border: 2px solid var(--accent);
+      background: #fcfffd;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+      background: var(--warm-soft);
+      color: var(--warm);
+    }
+
+    .time-tag {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .card h3 {
+      margin: 0.2rem 0 0.6rem;
+      font-size: 1.08rem;
+      line-height: 1.3;
+    }
+
+    .spice-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 1rem;
+    }
+
+    .spice-tag {
+      font-size: 0.73rem;
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      padding: 0.18rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: auto;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--surface-alt);
+    }
+    .card-actions .btn {
+      flex: 1;
+      justify-content: center;
+      padding: 0.5rem 0.5rem;
+      font-size: 0.85rem;
+    }
+
+    /* Sidebar Grocery List */
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 5.25rem;
+      max-height: calc(100vh - 6.5rem);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .sidebar-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .sidebar-header h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      color: var(--accent-hover);
+    }
+
+    .selected-recipes-box {
+      margin-bottom: 1rem;
+    }
+
+    .selected-chip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--accent-soft);
+      color: var(--accent-hover);
+      padding: 0.45rem 0.7rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      gap: 0.5rem;
+    }
+
+    .selected-chip button {
+      background: none;
+      border: none;
+      color: var(--accent-hover);
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 1.2rem;
+      min-width: 32px;
+      min-height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .grocery-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .grocery-group h4 {
+      margin: 0 0 0.4rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--surface-alt);
+      padding-bottom: 0.25rem;
+    }
+
+    .grocery-item {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.42rem 0;
+      font-size: 0.92rem;
+      cursor: pointer;
+      min-height: 36px;
+    }
+
+    .grocery-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--accent);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .grocery-item.checked span {
+      text-decoration: line-through;
+      color: var(--text-muted);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 1.75rem 0.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Mobile Floating Grocery Bar */
+    .mobile-grocery-bar {
+      display: none;
+      position: fixed;
+      left: calc(1rem + var(--safe-left));
+      right: calc(1rem + var(--safe-right));
+      bottom: calc(0.85rem + var(--safe-bottom));
+      background: var(--accent-hover);
+      color: #fff;
+      padding: 0.75rem 1.1rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      z-index: 45;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 19, 0.58);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border-radius: 14px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 1.5rem 1.75rem calc(1.75rem + var(--safe-bottom));
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .modal-header h2 {
+      margin: 0.25rem 0 0;
+      font-size: 1.35rem;
+      line-height: 1.25;
+    }
+
+    .close-btn {
+      background: var(--surface-alt);
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Modal Servings Scaler */
+    .modal-scaler {
+      background: var(--accent-soft);
+      border: 1px solid #b7e4c7;
+      border-radius: 10px;
+      padding: 0.7rem 0.95rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .modal-scaler-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent-hover);
+    }
+
+    .modal-scaler-btns {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .scale-pill {
+      background: #fff;
+      border: 1px solid #95d5b2;
+      color: var(--accent-hover);
+      border-radius: 7px;
+      min-width: 40px;
+      min-height: 36px;
+      padding: 0.25rem 0.6rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .scale-pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .box-panel {
+      background: var(--surface-alt);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .box-panel h4 {
+      margin: 0 0 0.6rem;
+      font-size: 0.95rem;
+      color: var(--accent-hover);
+    }
+
+    .box-panel ul {
+      margin: 0;
+      padding-left: 1.15rem;
+      font-size: 0.92rem;
+    }
+
+    .box-panel li { margin-bottom: 0.35rem; }
+
+    .steps-list {
+      padding-left: 1.25rem;
+      font-size: 0.96rem;
+    }
+
+    .steps-list li {
+      margin-bottom: 0.75rem;
+      padding-left: 0.25rem;
+    }
+
+    /* Responsive Breakpoints for iPad & iPhone */
+    @media (max-width: 960px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        position: static;
+        max-height: none;
+      }
+      .mobile-grocery-bar {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: calc(0.85rem + var(--safe-top)) 1rem 0.85rem;
+      }
+      .brand h1 {
+        font-size: 1.2rem;
+      }
+      .container {
+        padding: 1rem 1rem 5.5rem;
+        gap: 1.25rem;
+      }
+      .recipe-grid {
+        grid-template-columns: 1fr;
+      }
+      .modal-backdrop {
+        padding: 0;
+        align-items: flex-end;
+      }
+      .modal {
+        border-radius: 18px 18px 0 0;
+        max-height: 92dvh;
+        padding: 1.25rem 1.15rem calc(1.5rem + var(--safe-bottom));
+      }
+      .modal-grid {
+        grid-template-columns: 1fr;
+        gap: 0.85rem;
+      }
+    }
+
+    @media print {
+      header, .controls, .recipe-grid, .modal-backdrop, .file-banner, .mobile-grocery-bar {
+        display: none !important;
+      }
+      .container {
+        display: block;
+        padding: 0;
+      }
+      .sidebar {
+        border: none;
+        box-shadow: none;
+        max-height: none;
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>Spice Cupboard Kitchen</h1>
+      <p>50 Italian, Greek, Australian &amp; Thai meals &bull; 100% Metric</p>
+    </div>
+    <div class="header-actions">
+      <a href="editor.html" class="btn">Edit / Add Recipes</a>
+      <button class="btn" id="copyListBtn">Copy List</button>
+      <button class="btn btn-primary" onclick="window.print()">Print List</button>
+    </div>
+  </header>
+
+  <div class="file-banner" id="fileBanner">
+    <span><strong>Local File Notice:</strong> Click <strong>Load recipes.json</strong> if your browser blocked automatic loading.</span>
+    <label class="btn btn-primary btn-sm">
+      Load recipes.json
+      <input type="file" id="jsonFileInput" accept=".json" />
+    </label>
+  </div>
+
+  <div class="container">
+    <!-- Left Column: Recipe Browser -->
+    <main>
+      <div class="controls">
+        <div class="search-row">
+          <input type="search" id="searchInput" class="search-input" placeholder="Search recipes, ingredients, or spices..." enterkeyhint="search" />
+          <button class="btn" id="resetFiltersBtn">Reset</button>
+        </div>
+        <div class="pills" id="cuisinePills">
+          <button class="pill active" data-cuisine="All">All (50)</button>
+          <button class="pill" data-cuisine="Italian">Italian</button>
+          <button class="pill" data-cuisine="Greek">Greek</button>
+          <button class="pill" data-cuisine="Australian">Australian</button>
+          <button class="pill" data-cuisine="Thai">Thai</button>
+        </div>
+        <div class="pills" id="spicePills"></div>
+      </div>
+
+      <div class="recipe-grid" id="recipeGrid"></div>
+    </main>
+
+    <!-- Right Column: Weekly Meal Plan & Consolidated Grocery List -->
+    <aside class="sidebar" id="grocerySidebar">
+      <div class="sidebar-header">
+        <h2>Grocery List (<span id="selectedCount">0</span> meals)</h2>
+        <button class="btn btn-sm" id="clearPlanBtn">Clear</button>
+      </div>
+
+      <div class="selected-recipes-box" id="selectedRecipesBox"></div>
+      <div id="groceryListContainer">
+        <div class="empty-state">
+          Tap <strong>+ Add to List</strong> on any recipe to build your combined grocery list.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Mobile Quick-Jump Bar for iPhone -->
+  <div class="mobile-grocery-bar" id="mobileGroceryBar" onclick="document.getElementById('grocerySidebar').scrollIntoView({behavior:'smooth'})">
+    <span id="mobileBarSummary">0 meals in grocery list</span>
+    <span>View List &darr;</span>
+  </div>
+
+  <!-- Recipe Detail Modal -->
+  <div class="modal-backdrop" id="recipeModal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <span class="badge" id="modalCuisine"></span>
+          <h2 id="modalTitle"></h2>
+          <div class="time-tag" id="modalTimes" style="margin-top:0.35rem;"></div>
+        </div>
+        <button class="close-btn" id="closeModalBtn" aria-label="Close">&times;</button>
+      </div>
+
+      <!-- Quick Live Servings Scaler inside Modal -->
+      <div class="modal-scaler">
+        <span class="modal-scaler-label" id="modalServingsLabel">Servings: 4</span>
+        <div class="modal-scaler-btns" id="modalScaleBtns">
+          <button type="button" class="scale-pill" data-mult="0.5">&frac12;x</button>
+          <button type="button" class="scale-pill active" data-mult="1">1x</button>
+          <button type="button" class="scale-pill" data-mult="1.5">1.5x</button>
+          <button type="button" class="scale-pill" data-mult="2">2x</button>
+        </div>
+      </div>
+
+      <div class="modal-grid">
+        <div class="box-panel">
+          <h4>Ingredients (Metric)</h4>
+          <ul id="modalIngredients"></ul>
+        </div>
+        <div class="box-panel">
+          <h4>Resources &amp; Equipment</h4>
+          <ul id="modalEquipment"></ul>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="margin:0 0 0.6rem; color:var(--accent-hover);">Method &amp; Process</h4>
+        <ol class="steps-list" id="modalSteps"></ol>
+      </div>
+
+      <div style="margin-top:1.5rem; display:flex; justify-content:flex-end; gap:0.75rem; flex-wrap:wrap;">
+        <button class="btn" id="modalCloseFooterBtn">Close</button>
+        <button class="btn btn-primary" id="modalTogglePlanBtn">+ Add to Grocery List</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allRecipes = [];
+    let spiceCupboard = [];
+    let selectedRecipeIds = new Set(JSON.parse(localStorage.getItem("selectedRecipes") || "[]"));
+    let checkedGroceryKeys = new Set(JSON.parse(localStorage.getItem("checkedGroceries") || "[]"));
+    let activeCuisine = "All";
+    let activeSpice = null;
+    let searchQuery = "";
+    let currentModalRecipe = null;
+    let currentModalMultiplier = 1;
+
+    const recipeGrid = document.getElementById("recipeGrid");
+    const searchInput = document.getElementById("searchInput");
+    const spicePills = document.getElementById("spicePills");
+    const fileBanner = document.getElementById("fileBanner");
+
+    async function loadRecipes() {
+      try {
+        const res = await fetch("recipes.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        initApp(data);
+      } catch (err) {
+        const cached = localStorage.getItem("spiceCupboardRecipesDB");
+        if (cached) {
+          initApp(JSON.parse(cached));
+        } else {
+          fileBanner.classList.add("visible");
+        }
+      }
+    }
+
+    document.getElementById("jsonFileInput").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result);
+          fileBanner.classList.remove("visible");
+          initApp(data);
+        } catch (err) {
+          alert("Could not parse JSON file: " + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    function initApp(data) {
+      spiceCupboard = data.spiceCupboard || [];
+      allRecipes = data.recipes || [];
+      updateCuisineCounts();
+      renderSpiceFilterPills();
+      renderRecipes();
+      renderGrocerySidebar();
+    }
+
+    function updateCuisineCounts() {
+      document.querySelectorAll("#cuisinePills .pill").forEach(btn => {
+        const c = btn.dataset.cuisine;
+        const count = c === "All"
+          ? allRecipes.length
+          : allRecipes.filter(r => r.cuisine === c).length;
+        btn.textContent = `${c} (${count})`;
+      });
+    }
+
+    function renderSpiceFilterPills() {
+      const keySpices = [
+        "Garlic", "Dried oregano", "Paprika", "Ground cumin",
+        "Turmeric", "Cinnamon", "Ground ginger", "Ground coriander",
+        "Dried thyme", "Bay leaves", "Chili powder"
+      ];
+      spicePills.innerHTML = keySpices.map(sp => `
+        <button class="pill ${activeSpice === sp ? "active" : ""}" data-spice="${sp}">${sp}</button>
+      `).join("");
+
+      spicePills.querySelectorAll(".pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const sp = btn.dataset.spice;
+          activeSpice = activeSpice === sp ? null : sp;
+          renderSpiceFilterPills();
+          renderRecipes();
+        });
+      });
+    }
+
+    function renderRecipes() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = allRecipes.filter(r => {
+        const matchesCuisine = activeCuisine === "All" || r.cuisine === activeCuisine;
+        const matchesSpice = !activeSpice || r.spicesUsed.some(s => s.toLowerCase().includes(activeSpice.toLowerCase()));
+        const matchesQuery = !q ||
+          r.title.toLowerCase().includes(q) ||
+          r.cuisine.toLowerCase().includes(q) ||
+          r.ingredients.some(i => i.name.toLowerCase().includes(q)) ||
+          r.spicesUsed.some(s => s.toLowerCase().includes(q));
+        return matchesCuisine && matchesSpice && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        recipeGrid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">No recipes match your current filters.</div>`;
+        return;
+      }
+
+      recipeGrid.innerHTML = filtered.map(r => {
+        const isSelected = selectedRecipeIds.has(r.id);
+        return `
+          <article class="card ${isSelected ? "selected" : ""}">
+            <div>
+              <div class="card-meta">
+                <span class="badge">${r.cuisine}</span>
+                <span class="time-tag">Prep ${r.prepTime} &bull; Cook ${r.cookTime}</span>
+              </div>
+              <h3>${r.title}</h3>
+              <div class="spice-tags">
+                ${r.spicesUsed.map(s => `<span class="spice-tag">${s}</span>`).join("")}
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn" onclick="openModal('${r.id}')">View Recipe</button>
+              <button class="btn ${isSelected ? "btn-primary" : ""}" onclick="toggleRecipe('${r.id}')">
+                ${isSelected ? "✓ Added" : "+ Add to List"}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function toggleRecipe(id) {
+      if (selectedRecipeIds.has(id)) {
+        selectedRecipeIds.delete(id);
+      } else {
+        selectedRecipeIds.add(id);
+      }
+      localStorage.setItem("selectedRecipes", JSON.stringify([...selectedRecipeIds]));
+      renderRecipes();
+      renderGrocerySidebar();
+      if (currentModalRecipe && currentModalRecipe.id === id) {
+        updateModalPlanButton();
+      }
+    }
+
+    function renderGrocerySidebar() {
+      const selectedRecipes = allRecipes.filter(r => selectedRecipeIds.has(r.id));
+      document.getElementById("selectedCount").textContent = selectedRecipes.length;
+      document.getElementById("mobileBarSummary").textContent =
+        selectedRecipes.length === 1
+          ? "1 meal in grocery list"
+          : `${selectedRecipes.length} meals in grocery list`;
+
+      const selectedBox = document.getElementById("selectedRecipesBox");
+      const listContainer = document.getElementById("groceryListContainer");
+
+      if (selectedRecipes.length === 0) {
+        selectedBox.innerHTML = "";
+        listContainer.innerHTML = `
+          <div class="empty-state">
+            Tap <strong>+ Add to List</strong> on any recipe to build your combined grocery list.
+          </div>
+        `;
+        return;
+      }
+
+      selectedBox.innerHTML = selectedRecipes.map(r => `
+        <div class="selected-chip">
+          <span onclick="openModal('${r.id}')" style="cursor:pointer;">${r.title}</span>
+          <button onclick="toggleRecipe('${r.id}')" title="Remove">&times;</button>
+        </div>
+      `).join("");
+
+      const map = new Map();
+      selectedRecipes.forEach(r => {
+        r.ingredients.forEach(ing => {
+          const key = `${ing.name.toLowerCase()}|${ing.unit.toLowerCase()}|${ing.category}`;
+          if (!map.has(key)) {
+            map.set(key, {
+              key,
+              name: ing.name,
+              amount: 0,
+              unit: ing.unit,
+              category: ing.category
+            });
+          }
+          map.get(key).amount += Number(ing.amount);
+        });
+      });
+
+      const categoryOrder = [
+        "Produce",
+        "Meat & Seafood",
+        "Dairy & Fridge",
+        "Bakery",
+        "Pantry",
+        "Spice Cupboard",
+        "Other"
+      ];
+
+      const grouped = {};
+      map.forEach(item => {
+        if (!grouped[item.category]) grouped[item.category] = [];
+        grouped[item.category].push(item);
+      });
+
+      let html = "";
+      categoryOrder.forEach(cat => {
+        if (!grouped[cat] || grouped[cat].length === 0) return;
+        grouped[cat].sort((a, b) => a.name.localeCompare(b.name));
+
+        html += `<div class="grocery-group"><h4>${cat}</h4>`;
+        grouped[cat].forEach(item => {
+          const isChecked = checkedGroceryKeys.has(item.key);
+          const amtDisplay = formatAmount(item.amount, item.unit);
+          html += `
+            <label class="grocery-item ${isChecked ? "checked" : ""}">
+              <input type="checkbox" ${isChecked ? "checked" : ""} onchange="toggleGroceryCheck('${encodeURIComponent(item.key)}')" />
+              <span><strong>${amtDisplay}</strong> ${item.name}</span>
+            </label>
+          `;
+        });
+        html += `</div>`;
+      });
+
+      listContainer.innerHTML = html;
+    }
+
+    function formatAmount(amount, unit) {
+      if (unit === "g" && amount >= 1000) {
+        return `${+(amount / 1000).toFixed(2)} kg`;
+      }
+      if (unit === "ml" && amount >= 1000) {
+        return `${+(amount / 1000).toFixed(2)} L`;
+      }
+      return `${+Number(amount).toFixed(2)} ${unit}`;
+    }
+
+    function toggleGroceryCheck(encodedKey) {
+      const key = decodeURIComponent(encodedKey);
+      if (checkedGroceryKeys.has(key)) {
+        checkedGroceryKeys.delete(key);
+      } else {
+        checkedGroceryKeys.add(key);
+      }
+      localStorage.setItem("checkedGroceries", JSON.stringify([...checkedGroceryKeys]));
+      renderGrocerySidebar();
+    }
+
+    function openModal(id) {
+      const recipe = allRecipes.find(r => r.id === id);
+      if (!recipe) return;
+      currentModalRecipe = recipe;
+      currentModalMultiplier = 1;
+
+      document.getElementById("modalCuisine").textContent = recipe.cuisine;
+      document.getElementById("modalTitle").textContent = recipe.title;
+      document.getElementById("modalTimes").textContent =
+        `Prep: ${recipe.prepTime}  |  Cook: ${recipe.cookTime}`;
+
+      document.querySelectorAll("#modalScaleBtns .scale-pill").forEach(btn => {
+        btn.classList.toggle("active", Number(btn.dataset.mult) === 1);
+      });
+
+      renderModalIngredients();
+
+      document.getElementById("modalEquipment").innerHTML = recipe.equipment.map(eq =>
+        `<li>${eq}</li>`
+      ).join("");
+
+      document.getElementById("modalSteps").innerHTML = recipe.steps.map(step =>
+        `<li>${step}</li>`
+      ).join("");
+
+      updateModalPlanButton();
+      document.getElementById("recipeModal").classList.add("open");
+    }
+
+    function renderModalIngredients() {
+      if (!currentModalRecipe) return;
+      const baseServings = currentModalRecipe.servings || 4;
+      const scaledServings = Math.max(1, Math.round(baseServings * currentModalMultiplier * 10) / 10);
+      document.getElementById("modalServingsLabel").textContent = `Servings: ${scaledServings}`;
+
+      document.getElementById("modalIngredients").innerHTML = currentModalRecipe.ingredients.map(i => {
+        const scaledAmt = Number(i.amount) * currentModalMultiplier;
+        return `<li><strong>${formatAmount(scaledAmt, i.unit)}</strong> ${i.name}</li>`;
+      }).join("");
+    }
+
+    document.querySelectorAll("#modalScaleBtns .scale-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        currentModalMultiplier = Number(btn.dataset.mult);
+        document.querySelectorAll("#modalScaleBtns .scale-pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderModalIngredients();
+      });
+    });
+
+    function updateModalPlanButton() {
+      const btn = document.getElementById("modalTogglePlanBtn");
+      const isSelected = selectedRecipeIds.has(currentModalRecipe.id);
+      btn.textContent = isSelected ? "✓ In Grocery List (Remove)" : "+ Add to Grocery List";
+    }
+
+    document.getElementById("modalTogglePlanBtn").addEventListener("click", () => {
+      if (currentModalRecipe) toggleRecipe(currentModalRecipe.id);
+    });
+
+    function closeModal() {
+      document.getElementById("recipeModal").classList.remove("open");
+      currentModalRecipe = null;
+    }
+
+    document.getElementById("closeModalBtn").addEventListener("click", closeModal);
+    document.getElementById("modalCloseFooterBtn").addEventListener("click", closeModal);
+    document.getElementById("recipeModal").addEventListener("click", (e) => {
+      if (e.target.id === "recipeModal") closeModal();
+    });
+
+    document.querySelectorAll("#cuisinePills .pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#cuisinePills .pill").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        activeCuisine = btn.dataset.cuisine;
+        renderRecipes();
+      });
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderRecipes();
+    });
+
+    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
+      searchQuery = "";
+      searchInput.value = "";
+      activeCuisine = "All";
+      activeSpice = null;
+      document.querySelectorAll("#cuisinePills .pill").forEach(p => {
+        p.classList.toggle("active", p.dataset.cuisine === "All");
+      });
+      renderSpiceFilterPills();
+      renderRecipes();
+    });
+
+    document.getElementById("clearPlanBtn").addEventListener("click", () => {
+      selectedRecipeIds.clear();
+      checkedGroceryKeys.clear();
+      localStorage.removeItem("selectedRecipes");
+      localStorage.removeItem("checkedGroceries");
+      renderRecipes();
+      renderGrocerySidebar();
+    });
+
+    document.getElementById("copyListBtn").addEventListener("click", async () => {
+      const selectedRecipes = allRecipes.filter(r => selectedRecipeIds.has(r.id));
+      if (selectedRecipes.length === 0) {
+        alert("Add at least one recipe to your grocery list first.");
+        return;
+      }
+
+      const lines = ["WEEKLY MEAL PLAN:", ...selectedRecipes.map(r => `- ${r.title}`), "", "GROCERY LIST:"];
+      document.querySelectorAll(".grocery-group").forEach(group => {
+        lines.push(`
+[${group.querySelector("h4").textContent}]`);
+        group.querySelectorAll(".grocery-item span").forEach(item => {
+          lines.push(`- ${item.textContent}`);
+        });
+      });
+
+      try {
+        await navigator.clipboard.writeText(lines.join("
+"));
+        const btn = document.getElementById("copyListBtn");
+        btn.textContent = "Copied!";
+        setTimeout(() => (btn.textContent = "Copy List"), 2000);
+      } catch {
+        alert("Copy failed — use Print List instead.");
+      }
+    });
+
+    loadRecipes();
+  </script>
+</body>
+</html>

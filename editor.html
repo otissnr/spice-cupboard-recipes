@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Recipe Editor" />
+  <title>Recipe Editor & Scaler — Spice Cupboard Kitchen</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-alt: #f1efe9;
+      --text: #1f2421;
+      --text-muted: #5c6660;
+      --accent: #2d6a4f;
+      --accent-hover: #1b4332;
+      --accent-soft: #d8f3dc;
+      --danger: #b5342b;
+      --danger-soft: #fde8e7;
+      --border: #e2dfd7;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      --radius: 12px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(45, 106, 79, 0.14);
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: var(--safe-bottom);
+      overflow-x: hidden;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: calc(1rem + var(--safe-top)) calc(1.5rem + var(--safe-right)) 1rem calc(1.5rem + var(--safe-left));
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--accent-hover);
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 0.1rem 0 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 0.55rem 0.9rem;
+      min-height: 44px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      transition: all 0.15s;
+      text-decoration: none;
+      touch-action: manipulation;
+    }
+    .btn:hover { background: #e6e3da; }
+    .btn input[type="file"] { display: none; }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-danger {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: #f5c2bf;
+    }
+    .btn-danger:hover { background: #fbd5d3; }
+
+    .status-banner {
+      background: #fff8e6;
+      border-bottom: 1px solid #f0dca8;
+      padding: 0.65rem calc(1.5rem + var(--safe-right)) 0.65rem calc(1.5rem + var(--safe-left));
+      font-size: 0.85rem;
+      color: #6b4e09;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .status-banner.visible { display: flex; }
+
+    .toast {
+      position: fixed;
+      bottom: calc(1.25rem + var(--safe-bottom));
+      right: calc(1.25rem + var(--safe-right));
+      background: var(--accent-hover);
+      color: #fff;
+      padding: 0.75rem 1.2rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: all 0.2s;
+      z-index: 100;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .layout {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 1.5rem calc(1.5rem + var(--safe-right)) 4rem calc(1.5rem + var(--safe-left));
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 1.75rem;
+      align-items: start;
+    }
+
+    /* Left Sidebar: Recipe Selector */
+    .sidebar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 5.2rem;
+      max-height: calc(100vh - 6.2rem);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .sidebar-search {
+      width: 100%;
+      padding: 0.6rem 0.85rem;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 16px; /* Prevents iOS Safari auto-zoom */
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .recipe-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .recipe-list-item {
+      padding: 0.65rem 0.8rem;
+      border-radius: 9px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.12s;
+      min-height: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .recipe-list-item:hover { background: var(--surface-alt); }
+    .recipe-list-item.active {
+      background: var(--accent-soft);
+      border-color: #b7e4c7;
+    }
+
+    .recipe-list-item .title {
+      font-weight: 600;
+      font-size: 0.94rem;
+      display: block;
+    }
+
+    .recipe-list-item .sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Right Main Editor Card */
+    .editor-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.75rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 5.5rem;
+    }
+
+    .editor-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .editor-top h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--accent-hover);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .field.span-2 { grid-column: span 2; }
+
+    label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    /* 16px minimum font-size across all form controls prevents iPhone Safari input auto-zoom */
+    input[type="text"],
+    input[type="number"],
+    input[type="search"],
+    select,
+    textarea {
+      padding: 0.6rem 0.8rem;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 16px;
+      font-family: inherit;
+      background: var(--bg);
+      color: var(--text);
+      width: 100%;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+      background: #fff;
+    }
+
+    /* Scaling Box */
+    .scaler-box {
+      background: var(--accent-soft);
+      border: 1px solid #b7e4c7;
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.9rem;
+    }
+
+    .scaler-info h3 {
+      margin: 0 0 0.2rem;
+      font-size: 1rem;
+      color: var(--accent-hover);
+    }
+    .scaler-info p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: #244f3c;
+    }
+
+    .scaler-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .scaler-controls input[type="number"] {
+      width: 78px;
+      background: #fff;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .preset-btn {
+      background: #fff;
+      border: 1px solid #95d5b2;
+      color: var(--accent-hover);
+      border-radius: 8px;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0.4rem 0.7rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .preset-btn:hover { background: #edf8f0; }
+
+    /* Spice Checkboxes */
+    .section-block {
+      margin-bottom: 1.75rem;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: var(--accent-hover);
+    }
+
+    .spice-checklist {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 0.5rem;
+      background: var(--surface-alt);
+      padding: 0.9rem;
+      border-radius: 10px;
+    }
+
+    .spice-check {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 500;
+      color: var(--text);
+      min-height: 36px;
+    }
+    .spice-check input {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Dynamic Rows (Ingredients, Equipment, Steps) */
+    .ing-table-header {
+      display: grid;
+      grid-template-columns: 2fr 95px 100px 155px 44px;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding: 0 0.25rem 0.35rem;
+    }
+
+    .ing-row {
+      display: grid;
+      grid-template-columns: 2fr 95px 100px 155px 44px;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+      align-items: center;
+    }
+
+    .list-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+      align-items: flex-start;
+    }
+    .list-row input, .list-row textarea { flex: 1; }
+
+    .step-num {
+      min-width: 30px;
+      height: 30px;
+      background: var(--surface-alt);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    .icon-del {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--danger);
+      border-radius: 9px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .icon-del:hover { background: var(--danger-soft); }
+
+    .editor-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      margin-top: 1.5rem;
+    }
+
+    /* iPad & iPhone Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 1rem 1rem 3.5rem;
+        gap: 1.25rem;
+      }
+      .sidebar {
+        position: static;
+        max-height: 290px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      header {
+        padding: calc(0.85rem + var(--safe-top)) 1rem 0.85rem;
+      }
+      .brand h1 {
+        font-size: 1.18rem;
+      }
+      .editor-card {
+        padding: 1.15rem 1rem;
+      }
+      .field.span-2 {
+        grid-column: span 1;
+      }
+      .ing-table-header {
+        display: none;
+      }
+      .ing-row {
+        grid-template-columns: 1fr 1fr;
+        background: var(--surface-alt);
+        padding: 0.75rem;
+        border-radius: 10px;
+        gap: 0.55rem;
+      }
+      .ing-row .ing-name {
+        grid-column: 1 / -1;
+        background: #fff;
+      }
+      .ing-row .ing-amount,
+      .ing-row .ing-unit,
+      .ing-row .ing-cat {
+        background: #fff;
+      }
+      .ing-row .icon-del {
+        justify-self: end;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>Recipe Editor &amp; Scaler</h1>
+      <p>Edit recipes, create new meals, scale servings &amp; export <code>recipes.json</code></p>
+    </div>
+    <div class="header-actions">
+      <a href="index.html" class="btn">&larr; Planner</a>
+      <label class="btn" title="Load recipes.json manually">
+        <span>Load JSON</span>
+        <input type="file" id="jsonFileInput" accept=".json" />
+      </label>
+      <button class="btn" id="newRecipeBtn">+ New</button>
+      <button class="btn btn-primary" id="downloadJsonBtn">Download JSON</button>
+    </div>
+  </header>
+
+  <div class="status-banner" id="statusBanner">
+    <span>Could not auto-fetch <code>recipes.json</code>. Tap <strong>Load JSON</strong> above or start adding recipes.</span>
+  </div>
+
+  <div class="layout">
+    <!-- Left / Top on iPhone: Recipe Library List -->
+    <aside class="sidebar">
+      <input type="search" id="sidebarSearch" class="sidebar-search" placeholder="Filter recipes (50)..." enterkeyhint="search" />
+      <ul class="recipe-list" id="recipeList"></ul>
+    </aside>
+
+    <!-- Right / Bottom on iPhone: Editor Form -->
+    <main class="editor-card" id="editorCard">
+      <div class="editor-top">
+        <h2 id="editorHeading">Create New Recipe</h2>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <button class="btn" id="duplicateBtn" type="button" style="display:none;">Duplicate</button>
+          <button class="btn btn-danger" id="deleteBtn" type="button" style="display:none;">Delete</button>
+        </div>
+      </div>
+
+      <!-- Servings Scaler Bar -->
+      <div class="scaler-box">
+        <div class="scaler-info">
+          <h3>Scale Recipe Servings</h3>
+          <p>Recalculates all metric ingredient amounts proportionally.</p>
+        </div>
+        <div class="scaler-controls">
+          <label for="targetServingsInput" style="color:var(--accent-hover);">Serves:</label>
+          <input type="number" id="targetServingsInput" min="1" max="100" step="1" value="4" inputmode="numeric" />
+          <button type="button" class="preset-btn" onclick="scaleByFactor(0.5)">&frac12;x</button>
+          <button type="button" class="preset-btn" onclick="scaleByFactor(2)">2x</button>
+          <button type="button" class="preset-btn" onclick="scaleByFactor(3)">3x</button>
+          <button type="button" class="btn btn-primary" id="applyScaleBtn">Apply</button>
+        </div>
+      </div>
+
+      <form id="recipeForm" onsubmit="return false;">
+        <div class="form-grid">
+          <div class="field span-2">
+            <label for="titleInput">Recipe Title</label>
+            <input type="text" id="titleInput" placeholder="e.g., Crispy Garlic & Oregano Lamb Cutlets" required />
+          </div>
+
+          <div class="field">
+            <label for="cuisineInput">Cuisine</label>
+            <select id="cuisineInput">
+              <option value="Italian">Italian</option>
+              <option value="Greek">Greek</option>
+              <option value="Australian">Australian</option>
+              <option value="Thai">Thai</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="servingsInput">Base Servings</label>
+            <input type="number" id="servingsInput" min="1" max="100" value="4" inputmode="numeric" required />
+          </div>
+
+          <div class="field">
+            <label for="prepTimeInput">Prep Time</label>
+            <input type="text" id="prepTimeInput" placeholder="e.g., 15 mins" value="15 mins" />
+          </div>
+
+          <div class="field">
+            <label for="cookTimeInput">Cook Time</label>
+            <input type="text" id="cookTimeInput" placeholder="e.g., 25 mins" value="25 mins" />
+          </div>
+        </div>
+
+        <!-- Spice Cupboard Selector -->
+        <div class="section-block">
+          <div class="section-header">
+            <h3>Spices Used (from your 15-Spice Cupboard)</h3>
+          </div>
+          <div class="spice-checklist" id="spiceChecklist"></div>
+        </div>
+
+        <!-- Ingredients Editor -->
+        <div class="section-block">
+          <div class="section-header">
+            <h3>Ingredients (Metric)</h3>
+            <button type="button" class="btn" id="addIngredientBtn">+ Add Ingredient</button>
+          </div>
+          <div class="ing-table-header">
+            <span>Ingredient Name</span>
+            <span>Amount</span>
+            <span>Unit</span>
+            <span>Grocery Aisle</span>
+            <span></span>
+          </div>
+          <div id="ingredientsContainer"></div>
+        </div>
+
+        <!-- Equipment / Resources Editor -->
+        <div class="section-block">
+          <div class="section-header">
+            <h3>Resources &amp; Equipment Needed</h3>
+            <button type="button" class="btn" id="addEquipmentBtn">+ Add Equipment</button>
+          </div>
+          <div id="equipmentContainer"></div>
+        </div>
+
+        <!-- Method / Steps Editor -->
+        <div class="section-block">
+          <div class="section-header">
+            <h3>Method &amp; Process Steps</h3>
+            <button type="button" class="btn" id="addStepBtn">+ Add Step</button>
+          </div>
+          <div id="stepsContainer"></div>
+        </div>
+
+        <div class="editor-footer">
+          <span style="font-size:0.84rem; color:var(--text-muted);">
+            Saves to browser memory immediately. Tap <strong>Download JSON</strong> to update GitHub.
+          </span>
+          <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+            <button type="button" class="btn" id="resetFormBtn">Revert</button>
+            <button type="button" class="btn btn-primary" id="saveRecipeBtn">Save Recipe</button>
+          </div>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">Saved!</div>
+
+  <script>
+    const DEFAULT_SPICES = [
+      "Salt", "Black pepper", "Garlic", "Onion", "Onion powder", "Garlic powder",
+      "Dried oregano", "Dried thyme", "Bay leaves", "Paprika", "Chili powder",
+      "Cayenne pepper / chili flakes", "Ground cumin", "Ground coriander",
+      "Turmeric", "Cinnamon", "Ground ginger"
+    ];
+
+    const GROCERY_CATEGORIES = [
+      "Produce", "Meat & Seafood", "Dairy & Fridge", "Bakery", "Pantry", "Spice Cupboard", "Other"
+    ];
+
+    const METRIC_UNITS = [
+      "g", "kg", "ml", "l", "tsp", "tbsp", "whole", "cloves", "slices", "leaves", "sheets", "loaf"
+    ];
+
+    let allRecipes = [];
+    let spiceCupboardList = [...DEFAULT_SPICES];
+    let currentRecipeId = null;
+
+    const recipeListEl = document.getElementById("recipeList");
+    const sidebarSearch = document.getElementById("sidebarSearch");
+    const statusBanner = document.getElementById("statusBanner");
+    const editorHeading = document.getElementById("editorHeading");
+    const duplicateBtn = document.getElementById("duplicateBtn");
+    const deleteBtn = document.getElementById("deleteBtn");
+
+    const titleInput = document.getElementById("titleInput");
+    const cuisineInput = document.getElementById("cuisineInput");
+    const servingsInput = document.getElementById("servingsInput");
+    const targetServingsInput = document.getElementById("targetServingsInput");
+    const prepTimeInput = document.getElementById("prepTimeInput");
+    const cookTimeInput = document.getElementById("cookTimeInput");
+    const spiceChecklistEl = document.getElementById("spiceChecklist");
+    const ingredientsContainer = document.getElementById("ingredientsContainer");
+    const equipmentContainer = document.getElementById("equipmentContainer");
+    const stepsContainer = document.getElementById("stepsContainer");
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    async function init() {
+      renderSpiceCheckboxes([]);
+      try {
+        const res = await fetch("recipes.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        loadDatabase(data);
+      } catch (e) {
+        const cached = localStorage.getItem("spiceCupboardRecipesDB");
+        if (cached) {
+          loadDatabase(JSON.parse(cached));
+          showToast("Loaded recipes from browser memory");
+        } else {
+          statusBanner.classList.add("visible");
+          startNewRecipe(false);
+        }
+      }
+    }
+
+    document.getElementById("jsonFileInput").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result);
+          statusBanner.classList.remove("visible");
+          loadDatabase(data);
+          showToast("Loaded " + (data.recipes || []).length + " recipes");
+        } catch (err) {
+          alert("Invalid JSON file: " + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    function loadDatabase(data) {
+      allRecipes = data.recipes || [];
+      if (Array.isArray(data.spiceCupboard) && data.spiceCupboard.length > 0) {
+        const combined = new Set([...DEFAULT_SPICES, ...data.spiceCupboard]);
+        spiceCupboardList = Array.from(combined);
+      }
+      localStorage.setItem("spiceCupboardRecipesDB", JSON.stringify({
+        spiceCupboard: data.spiceCupboard || DEFAULT_SPICES,
+        recipes: allRecipes
+      }));
+
+      renderSidebar();
+      if (allRecipes.length > 0) {
+        selectRecipe(allRecipes[0].id, false);
+      } else {
+        startNewRecipe(false);
+      }
+    }
+
+    function renderSidebar() {
+      const q = sidebarSearch.value.trim().toLowerCase();
+      sidebarSearch.placeholder = `Filter recipes (${allRecipes.length})...`;
+
+      const filtered = allRecipes.filter(r =>
+        !q || r.title.toLowerCase().includes(q) || r.cuisine.toLowerCase().includes(q)
+      );
+
+      recipeListEl.innerHTML = filtered.map(r => `
+        <li class="recipe-list-item ${r.id === currentRecipeId ? "active" : ""}" onclick="selectRecipe('${r.id}', true)">
+          <span class="title">${escapeHtml(r.title)}</span>
+          <span class="sub">${escapeHtml(r.cuisine)} &bull; Serves ${r.servings}</span>
+        </li>
+      `).join("");
+    }
+
+    sidebarSearch.addEventListener("input", renderSidebar);
+
+    function renderSpiceCheckboxes(selectedSpices) {
+      const selectedSet = new Set(selectedSpices || []);
+      spiceChecklistEl.innerHTML = spiceCupboardList.map(spice => `
+        <label class="spice-check">
+          <input type="checkbox" value="${escapeAttr(spice)}" ${selectedSet.has(spice) ? "checked" : ""} />
+          <span>${escapeHtml(spice)}</span>
+        </label>
+      `).join("");
+    }
+
+    function selectRecipe(id, scrollOnMobile = false) {
+      const recipe = allRecipes.find(r => r.id === id);
+      if (!recipe) return;
+
+      currentRecipeId = recipe.id;
+      editorHeading.textContent = "Editing: " + recipe.title;
+      duplicateBtn.style.display = "inline-flex";
+      deleteBtn.style.display = "inline-flex";
+
+      titleInput.value = recipe.title || "";
+      cuisineInput.value = recipe.cuisine || "Italian";
+      servingsInput.value = recipe.servings || 4;
+      targetServingsInput.value = recipe.servings || 4;
+      prepTimeInput.value = recipe.prepTime || "";
+      cookTimeInput.value = recipe.cookTime || "";
+
+      renderSpiceCheckboxes(recipe.spicesUsed || []);
+
+      ingredientsContainer.innerHTML = "";
+      (recipe.ingredients || []).forEach(ing => addIngredientRow(ing));
+
+      equipmentContainer.innerHTML = "";
+      (recipe.equipment || []).forEach(eq => addEquipmentRow(eq));
+
+      stepsContainer.innerHTML = "";
+      (recipe.steps || []).forEach(st => addStepRow(st));
+
+      renderSidebar();
+
+      if (scrollOnMobile && window.innerWidth <= 960) {
+        document.getElementById("editorCard").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function startNewRecipe(scrollOnMobile = true) {
+      currentRecipeId = null;
+      editorHeading.textContent = "Create New Recipe";
+      duplicateBtn.style.display = "none";
+      deleteBtn.style.display = "none";
+
+      titleInput.value = "";
+      cuisineInput.value = "Italian";
+      servingsInput.value = 4;
+      targetServingsInput.value = 4;
+      prepTimeInput.value = "15 mins";
+      cookTimeInput.value = "25 mins";
+
+      renderSpiceCheckboxes(["Salt", "Black pepper", "Garlic"]);
+
+      ingredientsContainer.innerHTML = "";
+      addIngredientRow({ name: "", amount: 250, unit: "g", category: "Produce" });
+      addIngredientRow({ name: "Salt", amount: 1, unit: "tsp", category: "Spice Cupboard" });
+
+      equipmentContainer.innerHTML = "";
+      addEquipmentRow("Large frying pan");
+      addEquipmentRow("Chef's knife & chopping board");
+
+      stepsContainer.innerHTML = "";
+      addStepRow("");
+
+      renderSidebar();
+
+      if (scrollOnMobile && window.innerWidth <= 960) {
+        document.getElementById("editorCard").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function addIngredientRow(ing = { name: "", amount: "", unit: "g", category: "Produce" }) {
+      const row = document.createElement("div");
+      row.className = "ing-row";
+
+      const unitOptions = METRIC_UNITS.includes(ing.unit)
+        ? METRIC_UNITS
+        : [ing.unit, ...METRIC_UNITS];
+
+      row.innerHTML = `
+        <input type="text" class="ing-name" placeholder="Ingredient (e.g., Chicken breast, diced)" value="${escapeAttr(ing.name || "")}" />
+        <input type="number" class="ing-amount" step="any" min="0" inputmode="decimal" placeholder="Amt" value="${ing.amount !== undefined ? ing.amount : ""}" />
+        <select class="ing-unit">
+          ${unitOptions.map(u => `<option value="${escapeAttr(u)}" ${u === ing.unit ? "selected" : ""}>${escapeHtml(u)}</option>`).join("")}
+        </select>
+        <select class="ing-cat">
+          ${GROCERY_CATEGORIES.map(c => `<option value="${escapeAttr(c)}" ${c === ing.category ? "selected" : ""}>${escapeHtml(c)}</option>`).join("")}
+        </select>
+        <button type="button" class="icon-del" title="Remove ingredient" onclick="this.parentElement.remove()">&times;</button>
+      `;
+      ingredientsContainer.appendChild(row);
+    }
+
+    function addEquipmentRow(val = "") {
+      const row = document.createElement("div");
+      row.className = "list-row";
+      row.innerHTML = `
+        <input type="text" class="eq-input" placeholder="e.g., Large saucepan with lid" value="${escapeAttr(val)}" />
+        <button type="button" class="icon-del" title="Remove equipment" onclick="this.parentElement.remove()">&times;</button>
+      `;
+      equipmentContainer.appendChild(row);
+    }
+
+    function addStepRow(val = "") {
+      const row = document.createElement("div");
+      row.className = "list-row";
+      const idx = stepsContainer.children.length + 1;
+      row.innerHTML = `
+        <span class="step-num">${idx}</span>
+        <textarea class="step-input" rows="2" placeholder="Describe this cooking step...">${escapeHtml(val)}</textarea>
+        <button type="button" class="icon-del" title="Remove step" onclick="removeStepRow(this)">&times;</button>
+      `;
+      stepsContainer.appendChild(row);
+    }
+
+    function removeStepRow(btn) {
+      btn.parentElement.remove();
+      Array.from(stepsContainer.children).forEach((row, idx) => {
+        row.querySelector(".step-num").textContent = idx + 1;
+      });
+    }
+
+    function scaleByFactor(factor) {
+      const currentBase = parseFloat(servingsInput.value) || 4;
+      const newTarget = Math.max(1, Math.round(currentBase * factor));
+      targetServingsInput.value = newTarget;
+      applyServingsScale();
+    }
+
+    function applyServingsScale() {
+      const oldServings = parseFloat(servingsInput.value);
+      const newServings = parseFloat(targetServingsInput.value);
+
+      if (!oldServings || oldServings <= 0 || !newServings || newServings <= 0) {
+        alert("Please enter valid positive numbers for servings.");
+        return;
+      }
+
+      if (oldServings === newServings) {
+        showToast("Servings unchanged");
+        return;
+      }
+
+      const ratio = newServings / oldServings;
+
+      document.querySelectorAll("#ingredientsContainer .ing-row").forEach(row => {
+        const amtInput = row.querySelector(".ing-amount");
+        const val = parseFloat(amtInput.value);
+        if (!isNaN(val) && val > 0) {
+          const scaled = val * ratio;
+          amtInput.value = Number(scaled.toFixed(2));
+        }
+      });
+
+      servingsInput.value = newServings;
+      showToast(`Scaled from ${oldServings} to ${newServings} servings (${ratio.toFixed(2)}x)`);
+    }
+
+    document.getElementById("applyScaleBtn").addEventListener("click", applyServingsScale);
+
+    servingsInput.addEventListener("change", () => {
+      targetServingsInput.value = servingsInput.value;
+    });
+
+    function saveCurrentRecipe() {
+      const title = titleInput.value.trim();
+      if (!title) {
+        alert("Please enter a recipe title.");
+        titleInput.focus();
+        return;
+      }
+
+      const spicesUsed = Array.from(spiceChecklistEl.querySelectorAll("input:checked")).map(cb => cb.value);
+
+      const ingredients = Array.from(ingredientsContainer.querySelectorAll(".ing-row"))
+        .map(row => ({
+          name: row.querySelector(".ing-name").value.trim(),
+          amount: parseFloat(row.querySelector(".ing-amount").value) || 0,
+          unit: row.querySelector(".ing-unit").value,
+          category: row.querySelector(".ing-cat").value
+        }))
+        .filter(i => i.name.length > 0);
+
+      const equipment = Array.from(equipmentContainer.querySelectorAll(".eq-input"))
+        .map(inp => inp.value.trim())
+        .filter(Boolean);
+
+      const steps = Array.from(stepsContainer.querySelectorAll(".step-input"))
+        .map(ta => ta.value.trim())
+        .filter(Boolean);
+
+      const recipeObj = {
+        id: currentRecipeId || ("custom-" + Date.now()),
+        title,
+        cuisine: cuisineInput.value,
+        prepTime: prepTimeInput.value.trim() || "15 mins",
+        cookTime: cookTimeInput.value.trim() || "20 mins",
+        servings: parseInt(servingsInput.value, 10) || 4,
+        spicesUsed,
+        equipment,
+        ingredients,
+        steps
+      };
+
+      if (currentRecipeId) {
+        const idx = allRecipes.findIndex(r => r.id === currentRecipeId);
+        if (idx !== -1) allRecipes[idx] = recipeObj;
+      } else {
+        allRecipes.unshift(recipeObj);
+        currentRecipeId = recipeObj.id;
+      }
+
+      persistToLocalStorage();
+      selectRecipe(currentRecipeId, false);
+      showToast(`Saved "${recipeObj.title}"!`);
+    }
+
+    function persistToLocalStorage() {
+      localStorage.setItem("spiceCupboardRecipesDB", JSON.stringify({
+        spiceCupboard: spiceCupboardList,
+        recipes: allRecipes
+      }));
+    }
+
+    document.getElementById("downloadJsonBtn").addEventListener("click", () => {
+      const payload = {
+        spiceCupboard: [
+          "Salt", "Black pepper", "Garlic", "Onion / Onion powder", "Dried oregano",
+          "Dried thyme", "Bay leaves", "Paprika", "Chili powder",
+          "Cayenne pepper / chili flakes", "Ground cumin", "Ground coriander",
+          "Turmeric", "Cinnamon", "Ground ginger"
+        ],
+        recipes: allRecipes
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "recipes.json";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Downloaded updated recipes.json");
+    });
+
+    document.getElementById("newRecipeBtn").addEventListener("click", () => startNewRecipe(true));
+    document.getElementById("addIngredientBtn").addEventListener("click", () => addIngredientRow());
+    document.getElementById("addEquipmentBtn").addEventListener("click", () => addEquipmentRow());
+    document.getElementById("addStepBtn").addEventListener("click", () => addStepRow());
+    document.getElementById("saveRecipeBtn").addEventListener("click", saveCurrentRecipe);
+
+    document.getElementById("resetFormBtn").addEventListener("click", () => {
+      if (currentRecipeId) {
+        selectRecipe(currentRecipeId, false);
+        showToast("Reverted unsaved edits");
+      } else {
+        startNewRecipe(false);
+      }
+    });
+
+    duplicateBtn.addEventListener("click", () => {
+      if (!currentRecipeId) return;
+      const orig = allRecipes.find(r => r.id === currentRecipeId);
+      if (!orig) return;
+      const copy = JSON.parse(JSON.stringify(orig));
+      copy.id = "custom-" + Date.now();
+      copy.title = orig.title + " (Copy)";
+      allRecipes.unshift(copy);
+      persistToLocalStorage();
+      selectRecipe(copy.id, false);
+      showToast("Duplicated recipe");
+    });
+
+    deleteBtn.addEventListener("click", () => {
+      if (!currentRecipeId) return;
+      const target = allRecipes.find(r => r.id === currentRecipeId);
+      if (!target) return;
+      if (!confirm(`Delete "${target.title}" from your recipe list?`)) return;
+
+      allRecipes = allRecipes.filter(r => r.id !== currentRecipeId);
+      persistToLocalStorage();
+      renderSidebar();
+      if (allRecipes.length > 0) {
+        selectRecipe(allRecipes[0].id, false);
+      } else {
+        startNewRecipe(false);
+      }
+      showToast("Recipe deleted");
+    });
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return String(str).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    init();
+  </script>
+</body>
+</html>

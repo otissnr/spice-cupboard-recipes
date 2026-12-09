@@ -1,0 +1,5063 @@
+{
+  "spiceCupboard": [
+    "Salt",
+    "Black pepper",
+    "Garlic",
+    "Onion / Onion powder",
+    "Dried oregano",
+    "Dried thyme",
+    "Bay leaves",
+    "Paprika",
+    "Chili powder",
+    "Cayenne pepper / chili flakes",
+    "Ground cumin",
+    "Ground coriander",
+    "Turmeric",
+    "Cinnamon",
+    "Ground ginger"
+  ],
+  "recipes": [
+    {
+      "id": "it-01",
+      "title": "Spaghetti Bolognese",
+      "cuisine": "Italian",
+      "prepTime": "15 mins",
+      "cookTime": "45 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large heavy-based saucepan or Dutch oven",
+        "Large pasta pot",
+        "Colander",
+        "Wooden spoon",
+        "Chef's knife",
+        "Chopping board"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Spaghetti",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrot, finely grated",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Celery stick, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef stock",
+          "amount": 125,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 50,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 2,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil in a large heavy-based saucepan over medium heat. Add diced onion, carrot, and celery, and sauté for 6–8 minutes until softened.",
+        "Add minced garlic and cook for 1 minute until fragrant.",
+        "Turn heat to medium-high, add beef mince, and cook for 6–7 minutes, breaking up lumps with a wooden spoon until browned.",
+        "Stir in tomato paste, dried oregano, salt, and black pepper; cook for 1 minute.",
+        "Pour in crushed tomatoes, beef stock, and bay leaves. Bring to a gentle simmer, reduce heat to low, and cook partially covered for 30 minutes, stirring occasionally.",
+        "Meanwhile, boil spaghetti in a large pot of salted water according to packet instructions until al dente. Drain, reserving 60 ml pasta water.",
+        "Discard bay leaves from the ragu. Toss spaghetti with the sauce (loosening with pasta water if needed) and serve topped with grated Parmesan."
+      ]
+    },
+    {
+      "id": "it-02",
+      "title": "Spaghetti Carbonara",
+      "cuisine": "Italian",
+      "prepTime": "10 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic"
+      ],
+      "equipment": [
+        "Large pasta pot",
+        "Large frying pan",
+        "Mixing bowl",
+        "Whisk or fork",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Spaghetti",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Pancetta or streaky bacon, diced",
+          "amount": 200,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Eggs",
+          "amount": 3,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Egg yolk",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Pecorino Romano or Parmesan, finely grated",
+          "amount": 100,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic clove, bruised",
+          "amount": 1,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Black pepper, freshly cracked",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Bring a large pot of salted water to the boil and cook spaghetti until al dente.",
+        "While pasta cooks, whisk whole eggs, egg yolk, grated cheese, and cracked black pepper in a bowl until smooth.",
+        "Heat olive oil in a large frying pan over medium heat. Add pancetta and bruised garlic clove; fry for 5–6 minutes until pancetta is crisp. Remove and discard garlic clove, then turn off the heat.",
+        "Reserve 180 ml of starchy pasta water, then drain spaghetti and transfer directly into the warm frying pan with the pancetta.",
+        "Pour the egg and cheese mixture over the pasta, tossing rapidly with tongs while adding splashes of warm pasta water until a glossy, creamy sauce coats every strand (avoid high heat so eggs do not scramble).",
+        "Serve immediately with extra black pepper and grated cheese."
+      ]
+    },
+    {
+      "id": "it-03",
+      "title": "Classic Beef Lasagne",
+      "cuisine": "Italian",
+      "prepTime": "30 mins",
+      "cookTime": "50 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large saucepan",
+        "Medium saucepan",
+        "Whisk",
+        "20x30cm baking dish",
+        "Aluminium foil"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef mince",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Lasagne sheets",
+          "amount": 250,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Butter",
+          "amount": 50,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 50,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Milk",
+          "amount": 600,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Mozzarella cheese, grated",
+          "amount": 200,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 60,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 2,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 190°C. Heat olive oil in a large saucepan, sauté onion and garlic for 5 minutes, then brown beef mince over high heat.",
+        "Add crushed tomatoes, dried oregano, bay leaves, 1 tsp salt, and pepper. Simmer for 20 minutes until thickened, then remove bay leaves.",
+        "For the béchamel sauce, melt butter in a medium saucepan over medium heat, whisk in flour for 1 minute, then gradually whisk in milk until smooth and thickened (about 5 minutes). Season with remaining salt and pepper.",
+        "Spread a thin layer of meat sauce in the baking dish, followed by lasagne sheets, meat sauce, and béchamel. Repeat layers, finishing with béchamel, mozzarella, and Parmesan.",
+        "Cover with foil and bake for 25 minutes. Uncover and bake a further 15 minutes until golden and bubbling. Rest for 10 minutes before slicing."
+      ]
+    },
+    {
+      "id": "it-04",
+      "title": "Penne all'Arrabbiata",
+      "cuisine": "Italian",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Cayenne pepper / chili flakes",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Large pasta pot",
+        "Deep frying pan",
+        "Colander",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Penne pasta",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Canned whole peeled or crushed tomatoes",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, thinly sliced",
+          "amount": 4,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Fresh parsley, chopped (optional)",
+          "amount": 15,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Bring a large pot of salted water to the boil and cook penne until al dente.",
+        "Meanwhile, warm olive oil in a deep frying pan over medium-low heat. Add sliced garlic and chili flakes; cook gently for 1–2 minutes until garlic is fragrant and lightly golden (do not burn).",
+        "Pour in the tomatoes, breaking them up with a spoon, and add dried oregano, salt, and black pepper. Simmer briskly for 12–15 minutes until thickened.",
+        "Drain pasta, reserving 60 ml pasta water, and toss penne directly into the spicy tomato sauce with a splash of pasta water.",
+        "Serve hot scattered with parsley and grated Parmesan."
+      ]
+    },
+    {
+      "id": "it-05",
+      "title": "Creamy Mushroom Risotto",
+      "cuisine": "Italian",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried thyme"
+      ],
+      "equipment": [
+        "Wide heavy-based saucepan",
+        "Small saucepan (for stock)",
+        "Ladle",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Arborio risotto rice",
+          "amount": 320,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Swiss brown or button mushrooms, sliced",
+          "amount": 400,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Vegetable or chicken stock",
+          "amount": 1200,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Butter",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 70,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Keep stock warm in a small saucepan over low heat.",
+        "Heat olive oil and half the butter in a wide heavy-based pan over medium-high heat. Sauté sliced mushrooms for 6 minutes until browned, then set aside.",
+        "In the same pan, sauté diced onion for 4 minutes until translucent. Add garlic, dried thyme, and Arborio rice; stir for 2 minutes until rice edges turn translucent.",
+        "Add warm stock one ladleful at a time, stirring frequently and waiting until each addition is nearly absorbed before adding the next (about 18–20 minutes) until rice is creamy and al dente.",
+        "Stir in cooked mushrooms, remaining butter, Parmesan, salt, and black pepper. Rest for 2 minutes before serving."
+      ]
+    },
+    {
+      "id": "it-06",
+      "title": "Chicken Cacciatore",
+      "cuisine": "Italian",
+      "prepTime": "15 mins",
+      "cookTime": "40 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Dried thyme",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large deep skillet or Dutch oven with lid",
+        "Tongs",
+        "Chef's knife",
+        "Chopping board"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thighs, bone-in or boneless",
+          "amount": 800,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Red capsicum, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Button mushrooms, quartered",
+          "amount": 200,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Kalamata olives, pitted",
+          "amount": 80,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken stock",
+          "amount": 125,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Season chicken thighs with salt and black pepper. Heat olive oil in a large deep skillet over medium-high heat and sear chicken for 4 minutes per side until golden; transfer to a plate.",
+        "Add onion, capsicum, and mushrooms to the pan; sauté for 6 minutes until softened.",
+        "Stir in garlic, dried oregano, and dried thyme for 1 minute.",
+        "Pour in crushed tomatoes, chicken stock, olives, and bay leaf. Return chicken to the pan, nestling it into the sauce.",
+        "Cover and simmer gently over low-medium heat for 25 minutes until chicken is tender and cooked through. Remove bay leaf and serve with crusty bread or pasta."
+      ]
+    },
+    {
+      "id": "it-07",
+      "title": "Eggplant Parmigiana (Melanzane alla Parmigiana)",
+      "cuisine": "Italian",
+      "prepTime": "25 mins",
+      "cookTime": "40 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Large frying pan",
+        "Medium saucepan",
+        "20x25cm baking dish",
+        "Paper towels"
+      ],
+      "ingredients": [
+        {
+          "name": "Eggplants, sliced into 1cm rounds",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 700,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Mozzarella cheese, sliced or grated",
+          "amount": 200,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 80,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 4,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 190°C. Brush eggplant slices with 2 tbsp olive oil and season with 0.5 tsp salt. Pan-fry in batches over medium-high heat for 3 minutes per side until tender and golden; drain on paper towels.",
+        "Heat remaining olive oil in a saucepan, sauté onion and garlic for 4 minutes, then add crushed tomatoes, dried oregano, remaining salt, and pepper. Simmer for 12 minutes.",
+        "Spread a spoonful of tomato sauce in the baking dish, then layer eggplant slices, tomato sauce, mozzarella, and Parmesan. Repeat until all ingredients are used, finishing with cheeses on top.",
+        "Bake uncovered for 25–30 minutes until bubbling and golden brown. Rest for 10 minutes before serving."
+      ]
+    },
+    {
+      "id": "it-08",
+      "title": "Minestrone Soup",
+      "cuisine": "Italian",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Dried thyme",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large soup pot",
+        "Chef's knife",
+        "Chopping board",
+        "Ladle"
+      ],
+      "ingredients": [
+        {
+          "name": "Brown onion, diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrots, diced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Celery sticks, diced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Zucchini, diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Canned cannellini beans, drained and rinsed",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable stock",
+          "amount": 1000,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Small pasta (ditalini or macaroni)",
+          "amount": 100,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil in a large soup pot over medium heat. Add onion, carrots, and celery; cook for 6 minutes until softened.",
+        "Stir in zucchini, garlic, dried oregano, and dried thyme; cook for 2 minutes.",
+        "Add crushed tomatoes, vegetable stock, cannellini beans, bay leaf, salt, and black pepper. Bring to a boil, then simmer for 15 minutes.",
+        "Stir in the small pasta and cook for 8–10 minutes until pasta is tender.",
+        "Remove bay leaf and serve hot topped with grated Parmesan."
+      ]
+    },
+    {
+      "id": "it-09",
+      "title": "Fettuccine Alfredo",
+      "cuisine": "Italian",
+      "prepTime": "5 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic powder"
+      ],
+      "equipment": [
+        "Large pasta pot",
+        "Large frying pan",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Fettuccine pasta",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Unsalted butter",
+          "amount": 80,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Thickened cream",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan cheese, freshly grated",
+          "amount": 120,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper, freshly cracked",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Boil fettuccine in a large pot of salted water until al dente. Reserve 120 ml pasta water before draining.",
+        "In a large frying pan over low-medium heat, melt butter and pour in cream. Simmer gently for 2 minutes.",
+        "Whisk in garlic powder, salt, black pepper, and grated Parmesan until melted and smooth.",
+        "Toss drained fettuccine into the sauce with tongs, adding splashes of reserved pasta water until silky and well coated. Serve immediately."
+      ]
+    },
+    {
+      "id": "it-10",
+      "title": "Italian Meatballs in Marinara Sauce",
+      "cuisine": "Italian",
+      "prepTime": "20 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion powder",
+        "Dried oregano",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large mixing bowl",
+        "Large deep frying pan with lid",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef and pork mince (or all beef)",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Breadcrumbs",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Egg",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 50,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Onion powder",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "In a bowl, combine mince, breadcrumbs, egg, Parmesan, half the minced garlic, onion powder, 1 tsp dried oregano, 0.5 tsp salt, and pepper. Roll into 16 walnut-sized meatballs.",
+        "Heat olive oil in a large deep frying pan over medium-high heat. Brown meatballs all over for 5 minutes, then remove briefly.",
+        "Add remaining garlic and chili flakes to the pan for 30 seconds, then pour in crushed tomatoes, remaining oregano, and salt.",
+        "Return meatballs to the sauce, cover, and simmer gently for 18 minutes until cooked through. Serve over spaghetti or with crusty bread."
+      ]
+    },
+    {
+      "id": "it-11",
+      "title": "Margherita Pizza (Homemade)",
+      "cuisine": "Italian",
+      "prepTime": "20 mins",
+      "cookTime": "15 mins",
+      "servings": 2,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Baking tray or pizza stone",
+        "Mixing bowl",
+        "Rolling pin"
+      ],
+      "ingredients": [
+        {
+          "name": "Plain or bread flour",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Instant dried yeast",
+          "amount": 7,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Warm water",
+          "amount": 190,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Canned crushed tomatoes or passata",
+          "amount": 200,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic clove, minced",
+          "amount": 1,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fresh mozzarella, torn",
+          "amount": 200,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to its highest setting (240°C–250°C) with a baking tray inside.",
+        "Mix flour, yeast, and 0.75 tsp salt. Stir in warm water and 1 tbsp olive oil, then knead on a floured surface for 6 minutes until elastic. Rest covered for 15 minutes.",
+        "Mix passata, minced garlic, dried oregano, remaining salt, and black pepper for the quick sauce.",
+        "Divide dough in two, stretch or roll into thin 25cm bases, spread with tomato sauce, top with torn mozzarella, and drizzle with remaining olive oil.",
+        "Slide onto the hot baking tray and bake for 10–12 minutes until blistered and golden."
+      ]
+    },
+    {
+      "id": "it-12",
+      "title": "Caprese Chicken Skillet",
+      "cuisine": "Italian",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Ovenproof frying pan",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast fillets",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Cherry tomatoes, halved",
+          "amount": 250,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Mozzarella cheese, sliced",
+          "amount": 150,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Balsamic vinegar",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Season chicken breasts with salt, black pepper, and dried oregano.",
+        "Heat olive oil in a large frying pan over medium-high heat. Sear chicken for 5 minutes per side until golden and almost cooked through.",
+        "Scatter cherry tomatoes, minced garlic, and balsamic vinegar around the chicken; simmer for 3 minutes until tomatoes burst.",
+        "Top each chicken breast with mozzarella slices, cover the pan with a lid (or place under a hot grill) for 3 minutes until cheese melts. Spoon pan juices over to serve."
+      ]
+    },
+    {
+      "id": "it-13",
+      "title": "Spaghetti Aglio e Olio",
+      "cuisine": "Italian",
+      "prepTime": "5 mins",
+      "cookTime": "12 mins",
+      "servings": 2,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large pasta pot",
+        "Large frying pan",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Spaghetti",
+          "amount": 250,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Extra virgin olive oil",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, thinly sliced",
+          "amount": 5,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fresh flat-leaf parsley, finely chopped",
+          "amount": 20,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Parmesan cheese, grated (optional)",
+          "amount": 30,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Cook spaghetti in well-salted boiling water until just shy of al dente, reserving 120 ml pasta water.",
+        "Meanwhile, gently warm olive oil in a large frying pan over low heat. Add sliced garlic and chili flakes; swirl gently for 2–3 minutes until garlic is pale golden and aromatic.",
+        "Add 60 ml pasta water to stop the garlic browning, then add drained spaghetti, chopped parsley, and black pepper.",
+        "Toss vigorously over medium heat for 1 minute until emulsified and glossy. Serve with Parmesan if desired."
+      ]
+    },
+    {
+      "id": "gr-01",
+      "title": "Greek Moussaka",
+      "cuisine": "Greek",
+      "prepTime": "35 mins",
+      "cookTime": "50 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Cinnamon",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Baking trays",
+        "Large frying pan",
+        "Medium saucepan",
+        "Whisk",
+        "20x30cm baking dish"
+      ],
+      "ingredients": [
+        {
+          "name": "Eggplants, sliced 1cm thick",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Lamb or beef mince",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Butter",
+          "amount": 50,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 50,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Milk",
+          "amount": 500,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Egg",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan or Kefalotyri cheese, grated",
+          "amount": 60,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C. Brush eggplant slices with 2 tbsp olive oil, season with 0.5 tsp salt, and roast on baking trays for 20 minutes until tender.",
+        "Heat remaining oil in a pan, sauté onion and garlic for 4 minutes, then brown lamb mince over high heat.",
+        "Stir in tomato paste, crushed tomatoes, cinnamon, dried oregano, bay leaf, 0.5 tsp salt, and pepper. Simmer for 15 minutes until thick; discard bay leaf.",
+        "Make béchamel: melt butter, whisk in flour for 1 minute, gradually whisk in milk until thick. Cool slightly, then beat in the egg, half the cheese, and remaining salt.",
+        "Layer half the eggplant in a baking dish, top with meat sauce, remaining eggplant, béchamel, and remaining cheese. Bake at 180°C for 35–40 minutes until golden."
+      ]
+    },
+    {
+      "id": "gr-02",
+      "title": "Chicken Souvlaki Skewers",
+      "cuisine": "Greek",
+      "prepTime": "20 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano",
+        "Paprika"
+      ],
+      "equipment": [
+        "Mixing bowl",
+        "Metal or soaked wooden skewers",
+        "Grill pan or BBQ"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, cut into 3cm cubes",
+          "amount": 700,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Greek pita breads",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Bakery"
+        },
+        {
+          "name": "Red onion, thinly sliced",
+          "amount": 0.5,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Tomatoes, sliced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Whisk olive oil, lemon juice, minced garlic, dried oregano, paprika, salt, and black pepper in a bowl. Add chicken cubes and marinate for at least 15 minutes.",
+        "Thread chicken onto skewers.",
+        "Heat a grill pan or BBQ over medium-high heat. Cook skewers for 12–14 minutes, turning occasionally, until charred and cooked through.",
+        "Warm pita breads briefly on the grill and serve wrapped with chicken, sliced tomato, red onion, and tzatziki."
+      ]
+    },
+    {
+      "id": "gr-03",
+      "title": "Traditional Greek Salad (Horiatiki)",
+      "cuisine": "Greek",
+      "prepTime": "15 mins",
+      "cookTime": "0 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Large salad bowl",
+        "Chef's knife",
+        "Chopping board"
+      ],
+      "ingredients": [
+        {
+          "name": "Ripe tomatoes, cut into wedges",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Lebanese cucumbers, thick half-moons",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Green capsicum, sliced into rings",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Red onion, thinly sliced",
+          "amount": 0.5,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Kalamata olives",
+          "amount": 100,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Greek feta cheese, block",
+          "amount": 200,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Extra virgin olive oil",
+          "amount": 4,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Red wine vinegar",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Combine tomato wedges, cucumber, green capsicum, red onion, and Kalamata olives in a wide salad bowl.",
+        "Drizzle with olive oil and red wine vinegar, then toss gently with salt and black pepper.",
+        "Place the block of feta cheese on top, scatter generously with dried oregano, and serve immediately."
+      ]
+    },
+    {
+      "id": "gr-04",
+      "title": "Authentic Tzatziki Dip",
+      "cuisine": "Greek",
+      "prepTime": "15 mins",
+      "cookTime": "0 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Box grater",
+        "Clean tea towel or fine sieve",
+        "Mixing bowl"
+      ],
+      "ingredients": [
+        {
+          "name": "Thick Greek yoghurt",
+          "amount": 400,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Lebanese cucumber",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, finely grated",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Extra virgin olive oil",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lemon juice or white wine vinegar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Dried oregano (for garnish)",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Grate the cucumber coarsely, toss with 0.25 tsp salt, and squeeze out as much liquid as possible using a clean tea towel or sieve.",
+        "In a bowl, mix Greek yoghurt, drained cucumber, finely grated garlic, olive oil, lemon juice, remaining salt, and black pepper.",
+        "Chill for 15 minutes, then drizzle with a little extra olive oil and a pinch of dried oregano before serving."
+      ]
+    },
+    {
+      "id": "gr-05",
+      "title": "Spanakopita (Greek Spinach & Feta Pie)",
+      "cuisine": "Greek",
+      "prepTime": "25 mins",
+      "cookTime": "40 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Large frying pan",
+        "Large mixing bowl",
+        "20x30cm baking tin",
+        "Pastry brush"
+      ],
+      "ingredients": [
+        {
+          "name": "Filo pastry sheets",
+          "amount": 375,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Fresh spinach leaves (or thawed frozen, squeezed dry)",
+          "amount": 500,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Greek feta cheese, crumbled",
+          "amount": 250,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Ricotta cheese",
+          "amount": 150,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Eggs, lightly beaten",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Spring onions or brown onion, finely chopped",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 80,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 180°C. Heat 1 tbsp olive oil in a large pan, sauté onion and garlic for 3 minutes, then wilt spinach in batches. Cool and squeeze out excess moisture.",
+        "Mix chopped spinach with crumbled feta, ricotta, beaten eggs, dried oregano, salt, and black pepper.",
+        "Brush a baking tin with olive oil. Layer half the filo sheets in the tin, brushing each sheet lightly with olive oil.",
+        "Spread the spinach and feta filling evenly over the pastry, then top with remaining filo sheets, brushing each with oil and tucking in edges.",
+        "Score the top pastry into squares and bake for 35–40 minutes until crisp and deeply golden."
+      ]
+    },
+    {
+      "id": "gr-06",
+      "title": "Greek Lemon Roasted Potatoes (Patates Lemonates)",
+      "cuisine": "Greek",
+      "prepTime": "15 mins",
+      "cookTime": "55 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "Large roasting pan",
+        "Mixing bowl",
+        "Peeler",
+        "Chef's knife"
+      ],
+      "ingredients": [
+        {
+          "name": "Sebago or Russet potatoes, peeled and cut into thick wedges",
+          "amount": 1000,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 80,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Produce"
+        },
+        {
+          "name": "Chicken or vegetable stock",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 4,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C.",
+        "Place potato wedges in a large roasting pan. Whisk olive oil, lemon juice, stock, minced garlic, dried oregano, salt, and pepper, then pour over potatoes and toss well.",
+        "Roast uncovered for 35 minutes, turn potatoes over, and roast a further 20 minutes until the liquid is absorbed and potatoes are golden and crisp on the edges."
+      ]
+    },
+    {
+      "id": "gr-07",
+      "title": "Pastitsio (Greek Baked Pasta)",
+      "cuisine": "Greek",
+      "prepTime": "30 mins",
+      "cookTime": "45 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Cinnamon",
+        "Dried oregano",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large pasta pot",
+        "Large frying pan",
+        "Medium saucepan",
+        "Whisk",
+        "20x30cm baking dish"
+      ],
+      "ingredients": [
+        {
+          "name": "Penne or ziti pasta",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef or lamb mince",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Butter",
+          "amount": 60,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Milk",
+          "amount": 600,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Eggs",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Parmesan or Kefalotyri cheese, grated",
+          "amount": 100,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 180°C. Boil pasta until al dente, drain, and toss with 1 beaten egg and half the grated cheese.",
+        "Heat olive oil in a frying pan, sauté onion and garlic, then brown mince. Add crushed tomatoes, cinnamon, dried oregano, bay leaf, 0.5 tsp salt, and pepper. Simmer 15 minutes; discard bay leaf.",
+        "Make béchamel by melting butter, whisking in flour for 1 minute, then gradually whisking in milk until thick. Cool slightly, then whisk in the remaining egg and remaining salt.",
+        "Press pasta into the base of a baking dish, spread meat sauce over top, and pour béchamel over everything. Sprinkle with remaining cheese and bake for 35–40 minutes until golden."
+      ]
+    },
+    {
+      "id": "gr-08",
+      "title": "Soutzoukakia (Greek Spiced Meatballs in Tomato Sauce)",
+      "cuisine": "Greek",
+      "prepTime": "20 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Ground cumin",
+        "Cinnamon",
+        "Dried oregano",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Mixing bowl",
+        "Large frying pan with lid",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef or lamb mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Breadcrumbs",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Egg",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, grated",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 600,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Mix mince, breadcrumbs, egg, grated onion, 2 minced garlic cloves, ground cumin, half the cinnamon, dried oregano, 0.5 tsp salt, and pepper. Shape into oval meatballs.",
+        "Heat olive oil in a large pan over medium-high heat and brown meatballs on all sides for 5 minutes; set aside.",
+        "Add remaining garlic to the pan for 30 seconds, then pour in crushed tomatoes, remaining cinnamon, bay leaf, and remaining salt.",
+        "Return meatballs to the sauce, cover, and simmer for 18 minutes. Serve over rice or mashed potatoes."
+      ]
+    },
+    {
+      "id": "gr-09",
+      "title": "Avgolemono (Greek Chicken & Lemon Soup)",
+      "cuisine": "Greek",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large soup pot",
+        "Medium bowl",
+        "Whisk",
+        "Ladle"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast or thigh fillets",
+          "amount": 450,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Chicken stock",
+          "amount": 1500,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Orzo (risoni) or medium-grain white rice",
+          "amount": 120,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, halved",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, smashed",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Eggs",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Lemon juice, freshly squeezed",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Produce"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Place chicken, stock, halved onion, smashed garlic, bay leaf, salt, and pepper in a large pot. Bring to a boil, then simmer gently for 18 minutes until chicken is cooked.",
+        "Remove chicken, onion, garlic, and bay leaf. Shred the chicken with two forks.",
+        "Add orzo (or rice) to the simmering broth and cook for 10 minutes until tender, then return shredded chicken to the pot and turn off the heat.",
+        "In a bowl, whisk eggs and lemon juice until frothy. Slowly ladle 250 ml of hot broth into the egg mixture while whisking constantly to temper it.",
+        "Pour the tempered egg-lemon mixture back into the soup pot, stirring gently until creamy and velvety (do not boil). Serve immediately."
+      ]
+    },
+    {
+      "id": "gr-10",
+      "title": "Beef Stifado (Greek Beef & Shallot Stew)",
+      "cuisine": "Greek",
+      "prepTime": "20 mins",
+      "cookTime": "90 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Cinnamon",
+        "Dried oregano",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Dutch oven or heavy-based casserole pot with lid",
+        "Tongs",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chuck steak, cut into 4cm cubes",
+          "amount": 800,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Baby pearl onions or shallots, peeled",
+          "amount": 400,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Red wine vinegar",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef stock",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, whole peeled",
+          "amount": 4,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 2,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Season beef cubes with salt and pepper. Heat olive oil in a Dutch oven over high heat and sear beef in batches until browned; transfer to a plate.",
+        "Add whole shallots and garlic cloves to the pot; sauté for 4 minutes until lightly golden.",
+        "Stir in tomato paste, cinnamon, and dried oregano for 1 minute, then deglaze with red wine vinegar.",
+        "Return beef to the pot with crushed tomatoes, beef stock, and bay leaves. Bring to a simmer, cover tightly, and cook on low heat for 1 hour 15 minutes until beef is melt-in-your-mouth tender.",
+        "Remove bay leaves and serve with crusty bread or rice."
+      ]
+    },
+    {
+      "id": "gr-11",
+      "title": "Baked Greek Feta & Tomatoes (Bouyiourdi)",
+      "cuisine": "Greek",
+      "prepTime": "10 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Small ovenproof baking dish",
+        "Chef's knife"
+      ],
+      "ingredients": [
+        {
+          "name": "Greek feta cheese, block",
+          "amount": 250,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Ripe tomatoes, diced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Green capsicum, finely diced",
+          "amount": 0.5,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic clove, thinly sliced",
+          "amount": 1,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Extra virgin olive oil",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Crusty bread, to serve",
+          "amount": 1,
+          "unit": "loaf",
+          "category": "Bakery"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C.",
+        "Place the block of feta in a small ovenproof baking dish and surround with diced tomatoes, green capsicum, and sliced garlic.",
+        "Scatter dried oregano, chili flakes, and black pepper over the top, then drizzle generously with olive oil.",
+        "Bake for 18–20 minutes until the feta is soft and golden at the edges and tomatoes are bubbling. Serve immediately with warm crusty bread."
+      ]
+    },
+    {
+      "id": "gr-12",
+      "title": "Fasolada (Traditional Greek White Bean Soup)",
+      "cuisine": "Greek",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried oregano",
+        "Bay leaves",
+        "Paprika"
+      ],
+      "equipment": [
+        "Large soup pot",
+        "Wooden spoon",
+        "Chef's knife"
+      ],
+      "ingredients": [
+        {
+          "name": "Canned cannellini or white kidney beans, drained and rinsed",
+          "amount": 800,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrots, sliced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Celery sticks, sliced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Canned crushed tomatoes",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable stock",
+          "amount": 750,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Extra virgin olive oil",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat half the olive oil in a large pot over medium heat. Sauté onion, carrots, and celery for 6 minutes until softened.",
+        "Add garlic, paprika, and dried oregano; stir for 1 minute.",
+        "Pour in crushed tomatoes, vegetable stock, drained white beans, bay leaf, salt, and pepper. Simmer for 20 minutes until creamy and thick.",
+        "Remove bay leaf, swirl in the remaining extra virgin olive oil for richness, and serve with crusty bread."
+      ]
+    },
+    {
+      "id": "au-01",
+      "title": "Classic Aussie Chicken Parmigiana (Parmi)",
+      "cuisine": "Australian",
+      "prepTime": "20 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Garlic powder",
+        "Dried oregano"
+      ],
+      "equipment": [
+        "3 shallow bowls",
+        "Large frying pan",
+        "Baking tray",
+        "Meat mallet or rolling pin"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast schnitzels (or 2 large breasts halved horizontally)",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Eggs, beaten",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Panko breadcrumbs",
+          "amount": 150,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Parmesan cheese, grated",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Tomato passata or Napoli sauce",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Leg ham, sliced",
+          "amount": 100,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Mozzarella or tasty cheddar, grated",
+          "amount": 180,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable oil for shallow frying",
+          "amount": 80,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic powder",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven grill to 200°C. Set up three shallow bowls: flour seasoned with salt and pepper; beaten eggs; and panko breadcrumbs mixed with Parmesan, garlic powder, and dried oregano.",
+        "Coat each chicken schnitzel in flour, dip in egg, then press firmly into the seasoned breadcrumbs.",
+        "Heat vegetable oil in a large frying pan over medium-high heat. Fry schnitzels for 3–4 minutes per side until golden and crisp, then transfer to a baking tray.",
+        "Spoon Napoli sauce over each schnitzel, layer with sliced ham, and top generously with grated cheese.",
+        "Bake or grill for 8–10 minutes until cheese is melted and bubbling. Serve with hot chips and garden salad."
+      ]
+    },
+    {
+      "id": "au-02",
+      "title": "Traditional Australian Beef Meat Pies",
+      "cuisine": "Australian",
+      "prepTime": "25 mins",
+      "cookTime": "45 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried thyme",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Large frying pan",
+        "4 individual pie tins (10cm)",
+        "Pastry brush",
+        "Small bowl"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef stock",
+          "amount": 300,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Worcestershire sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tomato paste",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Shortcrust pastry sheets",
+          "amount": 2,
+          "unit": "sheets",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Puff pastry sheets",
+          "amount": 2,
+          "unit": "sheets",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Egg, beaten (for glaze)",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 1,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil in a frying pan over medium-high heat. Sauté onion and garlic for 4 minutes, then brown beef mince.",
+        "Sprinkle flour over the beef and stir for 1 minute. Gradually pour in beef stock, Worcestershire sauce, tomato paste, dried thyme, bay leaf, salt, and pepper.",
+        "Simmer for 15 minutes until rich and thick. Discard bay leaf and cool filling completely.",
+        "Preheat oven to 200°C. Line 4 greased pie tins with shortcrust pastry, spoon in cooled beef filling, brush edges with beaten egg, and top with puff pastry lids. Crimp edges and cut a steam slit.",
+        "Brush lids with beaten egg and bake for 25–30 minutes until puffed and golden. Serve with tomato sauce."
+      ]
+    },
+    {
+      "id": "au-03",
+      "title": "Aussie BBQ Beef Rissoles with Onion Gravy",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried thyme",
+        "Paprika"
+      ],
+      "equipment": [
+        "Mixing bowl",
+        "Large frying pan or BBQ hotplate",
+        "Spatula"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef mince",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Brown onions (1 grated for rissoles, 1 sliced for gravy)",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrot, finely grated",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Breadcrumbs",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Egg",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Worcestershire sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef stock",
+          "amount": 350,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Combine beef mince, grated onion, grated carrot, breadcrumbs, egg, minced garlic, Worcestershire sauce, paprika, dried thyme, 0.75 tsp salt, and pepper. Form into 8 thick patties.",
+        "Heat 1 tbsp oil in a large frying pan over medium-high heat. Cook rissoles for 4–5 minutes per side until browned and cooked through; transfer to a plate.",
+        "In the same pan, add remaining oil and sliced onion; cook for 6 minutes until caramelised.",
+        "Stir flour into the onions for 1 minute, then whisk in beef stock and remaining salt. Simmer 3 minutes until glossy, return rissoles to coat, and serve with mashed potatoes."
+      ]
+    },
+    {
+      "id": "au-04",
+      "title": "Curried Sausages (Classic Aussie Family Dinner)",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Turmeric",
+        "Ground cumin",
+        "Ground coriander",
+        "Ground ginger",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large deep frying pan",
+        "Chopping board",
+        "Chef's knife",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Thick beef sausages",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Brown onion, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrot, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Green apple, peeled and diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Plain flour",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef or chicken stock",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Frozen peas",
+          "amount": 100,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cayenne pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil in a large deep pan over medium-high heat. Brown whole sausages for 6–8 minutes, then remove and slice into 2cm bite-sized pieces.",
+        "In the same pan, sauté onion, carrot, and diced apple for 5 minutes until softened.",
+        "Add garlic, flour, turmeric, cumin, coriander, ginger, and cayenne; stir for 1 minute until fragrant.",
+        "Gradually pour in stock while stirring until smooth. Return sliced sausages to the pan and simmer for 12 minutes.",
+        "Stir in frozen peas, salt, and pepper, and cook 2 minutes more. Serve over steamed rice or mash."
+      ]
+    },
+    {
+      "id": "au-05",
+      "title": "Aussie Works Burger with Beetroot & Egg",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Onion powder",
+        "Garlic powder"
+      ],
+      "equipment": [
+        "BBQ hotplate or large frying pan",
+        "Mixing bowl",
+        "Spatula"
+      ],
+      "ingredients": [
+        {
+          "name": "Beef mince",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Burger buns, halved",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Bakery"
+        },
+        {
+          "name": "Eggs",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Streaky bacon rashers",
+          "amount": 4,
+          "unit": "slices",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Cheddar cheese slices",
+          "amount": 4,
+          "unit": "slices",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Canned sliced beetroot, drained",
+          "amount": 8,
+          "unit": "slices",
+          "category": "Pantry"
+        },
+        {
+          "name": "Pineapple rings, canned (optional)",
+          "amount": 4,
+          "unit": "slices",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown onion, sliced into rings",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Tomato, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Iceberg lettuce leaves",
+          "amount": 4,
+          "unit": "leaves",
+          "category": "Produce"
+        },
+        {
+          "name": "BBQ or tomato sauce",
+          "amount": 4,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Onion powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Gently mix beef mince with garlic powder, onion powder, salt, and pepper; shape into 4 wide patties.",
+        "Heat olive oil on a BBQ hotplate or large pan over medium-high heat. Cook patties for 4 minutes per side, topping with cheese slices in the final minute.",
+        "Alongside the patties, fry bacon rashers, onion rings, pineapple rings, and 4 fried eggs.",
+        "Toast cut sides of burger buns, then stack with lettuce, tomato, cheesy beef patty, bacon, fried egg, caramelised onions, pineapple, beetroot slices, and BBQ sauce."
+      ]
+    },
+    {
+      "id": "au-06",
+      "title": "Barramundi with Lemon Garlic Herb Butter",
+      "cuisine": "Australian",
+      "prepTime": "10 mins",
+      "cookTime": "12 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried thyme",
+        "Paprika"
+      ],
+      "equipment": [
+        "Large non-stick frying pan",
+        "Fish spatula",
+        "Small saucepan"
+      ],
+      "ingredients": [
+        {
+          "name": "Barramundi fillets, skin on",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Butter",
+          "amount": 50,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Lemon juice and wedges",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Pat barramundi fillets dry and season both sides with salt, black pepper, and paprika.",
+        "Heat olive oil in a large frying pan over medium-high heat. Place fillets skin-side down, pressing gently for 10 seconds, and cook for 5 minutes until skin is crisp.",
+        "Flip fillets, add butter, minced garlic, and dried thyme to the pan, and baste the fish with foaming butter for 2–3 minutes until cooked through.",
+        "Finish with fresh lemon juice and serve with crispy potatoes or salad."
+      ]
+    },
+    {
+      "id": "au-07",
+      "title": "Garlic Prawns (Aussie Pub Style)",
+      "cuisine": "Australian",
+      "prepTime": "10 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Paprika",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large frying pan",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Raw Australian tiger or king prawns, peeled and deveined",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Butter",
+          "amount": 40,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 4,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Thickened cream",
+          "amount": 150,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Fresh parsley, chopped",
+          "amount": 15,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Steamed white rice, to serve",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil and half the butter in a large frying pan over high heat. Sear prawns for 1.5 minutes per side until pink; remove to a plate.",
+        "Lower heat to medium, add remaining butter, minced garlic, paprika, and chili flakes; cook for 45 seconds.",
+        "Pour in cream and simmer for 2 minutes until slightly thickened.",
+        "Return prawns to the pan with lemon juice, salt, pepper, and parsley; toss for 1 minute and serve immediately over steamed rice."
+      ]
+    },
+    {
+      "id": "au-08",
+      "title": "Roast Lamb Leg with Garlic, Oregano & Crispy Potatoes",
+      "cuisine": "Australian",
+      "prepTime": "20 mins",
+      "cookTime": "90 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano",
+        "Dried thyme"
+      ],
+      "equipment": [
+        "Large roasting pan",
+        "Small knife",
+        "Foil"
+      ],
+      "ingredients": [
+        {
+          "name": "Bone-in lamb leg",
+          "amount": 1800,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Garlic cloves (4 slivered, 3 minced)",
+          "amount": 7,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Sebago potatoes, quartered",
+          "amount": 1000,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 4,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lemon juice",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C. Cut 12 small slits all over the lamb leg and push garlic slivers inside.",
+        "Mix 2 tbsp olive oil, minced garlic, lemon juice, dried oregano, dried thyme, 1.5 tsp salt, and pepper; rub all over the lamb.",
+        "Place lamb in a large roasting pan. Toss potatoes with remaining oil and salt, and arrange around the lamb.",
+        "Roast for 1 hour 15 minutes (for medium) to 1 hour 30 minutes (for well done), turning potatoes halfway. Rest lamb covered in foil for 15 minutes before carving."
+      ]
+    },
+    {
+      "id": "au-09",
+      "title": "Classic Aussie Sausage Rolls",
+      "cuisine": "Australian",
+      "prepTime": "20 mins",
+      "cookTime": "30 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Dried thyme",
+        "Paprika"
+      ],
+      "equipment": [
+        "Mixing bowl",
+        "Baking tray lined with baking paper",
+        "Pastry brush"
+      ],
+      "ingredients": [
+        {
+          "name": "Sausage mince or pork mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Puff pastry sheets, thawed",
+          "amount": 3,
+          "unit": "sheets",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, finely grated",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Carrot, finely grated",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Breadcrumbs",
+          "amount": 50,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Eggs (1 for filling, 1 for glaze)",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Tomato sauce (ketchup)",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 200°C. In a bowl, mix sausage mince, grated onion, grated carrot, minced garlic, breadcrumbs, 1 egg, tomato sauce, dried thyme, paprika, salt, and pepper.",
+        "Cut each puff pastry sheet in half horizontally to make 6 rectangles.",
+        "Spoon a log of mince down the centre of each pastry rectangle, brush one long edge with beaten egg, and roll up tightly with seam underneath.",
+        "Cut each log into 3–4 sausage rolls, place on a lined tray, brush with beaten egg, and bake for 25–30 minutes until puffed and golden."
+      ]
+    },
+    {
+      "id": "au-10",
+      "title": "Creamy Australian Pumpkin Soup",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "30 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Ground cumin",
+        "Ground coriander",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Large saucepan",
+        "Stick blender or jug blender",
+        "Chef's knife"
+      ],
+      "ingredients": [
+        {
+          "name": "Butternut or Kent pumpkin, peeled and cubed",
+          "amount": 1000,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown onion, chopped",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Potato, peeled and diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Vegetable or chicken stock",
+          "amount": 1000,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Thickened cream (or coconut milk)",
+          "amount": 100,
+          "unit": "ml",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat olive oil in a large saucepan over medium heat. Sauté onion for 5 minutes until soft, then add garlic, cumin, coriander, and ground ginger for 1 minute.",
+        "Add cubed pumpkin, diced potato, stock, salt, and black pepper. Bring to the boil, then simmer covered for 20 minutes until vegetables are tender.",
+        "Blend with a stick blender until velvety smooth, stir through cream, and serve with crusty sourdough toast."
+      ]
+    },
+    {
+      "id": "au-11",
+      "title": "Spaghetti & Lamb Chops with Mint-Free Herb Rub (Aussie BBQ Chops)",
+      "cuisine": "Australian",
+      "prepTime": "10 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Dried oregano",
+        "Dried thyme",
+        "Paprika"
+      ],
+      "equipment": [
+        "BBQ grill or heavy frying pan",
+        "Tongs",
+        "Small bowl"
+      ],
+      "ingredients": [
+        {
+          "name": "Lamb loin or forequarter chops",
+          "amount": 800,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Lemon wedges, to serve",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Dried oregano",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Dried thyme",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Mix olive oil, minced garlic, dried oregano, dried thyme, paprika, salt, and black pepper into a paste and rub over both sides of the lamb chops.",
+        "Preheat a BBQ grill or heavy frying pan over high heat.",
+        "Cook lamb chops for 4–5 minutes per side for medium (rendering the fat edge briefly with tongs), rest for 5 minutes, and serve with lemon wedges and salad."
+      ]
+    },
+    {
+      "id": "au-12",
+      "title": "Zucchini Slice (Classic Australian Lunchbox & Dinner Bake)",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "35 mins",
+      "servings": 6,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Onion",
+        "Garlic powder"
+      ],
+      "equipment": [
+        "Large mixing bowl",
+        "Box grater",
+        "20x30cm lined slice tin",
+        "Whisk"
+      ],
+      "ingredients": [
+        {
+          "name": "Zucchinis, coarsely grated",
+          "amount": 375,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown onion, finely diced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Streaky bacon, diced",
+          "amount": 150,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Cheddar cheese, grated",
+          "amount": 125,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Self-raising flour",
+          "amount": 150,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Eggs",
+          "amount": 5,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable or olive oil",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Garlic powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Preheat oven to 180°C and line a 20x30cm slice tin with baking paper.",
+        "Whisk eggs and oil together in a large bowl. Stir in grated zucchini, onion, bacon, cheddar cheese, self-raising flour, garlic powder, salt, and black pepper until well combined.",
+        "Pour into the prepared tin and bake for 30–35 minutes until golden and firm to the touch. Cool slightly before slicing."
+      ]
+    },
+    {
+      "id": "au-13",
+      "title": "Salt & Pepper Squid (Aussie Café Classic)",
+      "cuisine": "Australian",
+      "prepTime": "15 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic powder",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Deep heavy saucepan or wok",
+        "Mixing bowl",
+        "Slotted spoon",
+        "Paper towels"
+      ],
+      "ingredients": [
+        {
+          "name": "Squid hoods, cleaned and scored inside in a diamond pattern",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Cornflour",
+          "amount": 120,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil for frying",
+          "amount": 500,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lemon wedges, to serve",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Spring onions, thinly sliced",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper, coarsely ground",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Garlic powder",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Cut scored squid hoods into bite-sized rectangles and pat dry with paper towels.",
+        "In a bowl, mix cornflour, salt, coarsely ground black pepper, garlic powder, and chili flakes.",
+        "Heat vegetable oil in a deep saucepan or wok to 190°C. Toss squid in the seasoned cornflour, shaking off excess.",
+        "Fry squid in small batches for 60–90 seconds until crisp and curled. Drain on paper towels and serve immediately with sliced spring onions, lemon wedges, and aioli."
+      ]
+    },
+    {
+      "id": "th-01",
+      "title": "Pad Thai (Chicken or Prawn)",
+      "cuisine": "Thai",
+      "prepTime": "20 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Garlic",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Wok or large frying pan",
+        "Large bowl",
+        "Small bowl",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Flat rice stick noodles (Pad Thai noodles)",
+          "amount": 250,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken breast sliced thin (or peeled raw prawns)",
+          "amount": 400,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Eggs",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Bean sprouts",
+          "amount": 150,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Spring onions, cut into 4cm lengths",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Tamarind paste",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar or palm sugar",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Roasted peanuts, crushed",
+          "amount": 50,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lime, cut into wedges",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Soak rice noodles in warm water for 15 minutes until pliable (not mushy), then drain.",
+        "Whisk tamarind paste, fish sauce, and brown sugar together in a small bowl.",
+        "Heat vegetable oil in a wok over high heat. Stir-fry chicken (or prawns) and garlic for 3 minutes until cooked; push to one side.",
+        "Crack eggs into the wok, scramble briefly, then add drained noodles and the tamarind sauce. Toss briskly for 2 minutes until noodles absorb the sauce.",
+        "Fold in bean sprouts and spring onions for 30 seconds. Serve topped with crushed peanuts, chili flakes, and lime wedges."
+      ]
+    },
+    {
+      "id": "th-02",
+      "title": "Thai Green Chicken Curry (Gaeng Keow Wan Gai)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Ground cumin",
+        "Ground coriander",
+        "Ground ginger"
+      ],
+      "equipment": [
+        "Wok or deep saucepan",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, sliced",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Thai green curry paste",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Coconut milk",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken stock",
+          "amount": 125,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Green beans, trimmed and halved",
+          "amount": 150,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Red capsicum, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Jasmine rice, to serve",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat vegetable oil in a wok or deep saucepan over medium-high heat. Fry green curry paste, minced garlic, ground coriander, ground cumin, and ground ginger for 1 minute until aromatic.",
+        "Pour in half the coconut milk and simmer for 2 minutes until oil begins to separate.",
+        "Add chicken slices and stir-fry for 3 minutes until sealed.",
+        "Pour in remaining coconut milk, chicken stock, green beans, and capsicum; simmer for 10 minutes until chicken and vegetables are tender.",
+        "Season with fish sauce and brown sugar, and serve hot with steamed jasmine rice."
+      ]
+    },
+    {
+      "id": "th-03",
+      "title": "Thai Red Chicken Curry (Gaeng Daeng)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "20 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Garlic",
+        "Ground cumin",
+        "Ground coriander",
+        "Paprika",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Large deep frying pan or wok",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast or thigh fillets, sliced",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Thai red curry paste",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Coconut milk",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Bamboo shoots, canned and drained",
+          "amount": 150,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Red capsicum, sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Jasmine rice, to serve",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Paprika",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes (optional extra heat)",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat oil in a wok over medium-high heat. Fry red curry paste, garlic, ground coriander, cumin, and paprika for 1 minute.",
+        "Stir in coconut milk and bring to a gentle simmer.",
+        "Add chicken, bamboo shoots, and red capsicum. Simmer for 12–14 minutes until chicken is cooked through.",
+        "Stir in fish sauce, brown sugar, and chili flakes if using. Serve over jasmine rice."
+      ]
+    },
+    {
+      "id": "th-04",
+      "title": "Massaman Beef Curry",
+      "cuisine": "Thai",
+      "prepTime": "20 mins",
+      "cookTime": "75 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Onion",
+        "Cinnamon",
+        "Ground cumin",
+        "Ground coriander",
+        "Bay leaves"
+      ],
+      "equipment": [
+        "Dutch oven or heavy saucepan with lid",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chuck steak, cut into 3cm cubes",
+          "amount": 700,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Massaman curry paste",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Coconut milk",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Beef stock",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Potatoes, peeled and cubed",
+          "amount": 400,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown onion, cut into wedges",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Roasted unsalted peanuts",
+          "amount": 60,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Tamarind paste",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.75,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Bay leaves",
+          "amount": 2,
+          "unit": "leaves",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat oil in a heavy saucepan over medium heat. Fry Massaman curry paste, garlic, cinnamon, cumin, and coriander for 1 minute.",
+        "Add beef cubes and toss to coat in the spice paste for 3 minutes.",
+        "Pour in coconut milk, beef stock, and bay leaves. Bring to a boil, cover, and simmer gently for 50 minutes.",
+        "Add cubed potatoes, onion wedges, peanuts, tamarind paste, fish sauce, and brown sugar. Simmer uncovered for 20 minutes until potatoes and beef are tender.",
+        "Discard bay leaves and serve with steamed jasmine rice."
+      ]
+    },
+    {
+      "id": "th-05",
+      "title": "Pad Kra Pao (Thai Basil & Chili Pork/Chicken Stir-Fry)",
+      "cuisine": "Thai",
+      "prepTime": "10 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Black pepper",
+        "Garlic",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Wok or large frying pan",
+        "Small bowl",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Pork or chicken mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 5,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Green beans, sliced into 2cm pieces",
+          "amount": 100,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Thai basil or sweet basil leaves",
+          "amount": 40,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Oyster sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Soy sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Eggs (for crispy fried eggs on top)",
+          "amount": 4,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Jasmine rice, to serve",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Mix oyster sauce, soy sauce, fish sauce, brown sugar, and 2 tbsp water in a small bowl.",
+        "Heat 1 tbsp oil in a wok over high heat and fry 4 eggs until edges are crisp and whites are set; set aside.",
+        "Add remaining oil to the wok, stir-fry garlic and chili flakes for 20 seconds, then add mince and break it up over high heat for 4 minutes until browned.",
+        "Toss in green beans and the stir-fry sauce; cook for 2 minutes.",
+        "Turn off heat, fold through basil leaves and black pepper until wilted, and serve over jasmine rice topped with a crispy fried egg."
+      ]
+    },
+    {
+      "id": "th-06",
+      "title": "Tom Yum Goong (Hot & Sour Prawn Soup)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Ground ginger",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Medium saucepan",
+        "Ladle"
+      ],
+      "ingredients": [
+        {
+          "name": "Raw prawns, peeled and deveined",
+          "amount": 400,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Chicken or fish stock",
+          "amount": 1000,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Button or oyster mushrooms, sliced",
+          "amount": 200,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Cherry tomatoes, halved",
+          "amount": 150,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Lemongrass stalk, bruised (or 1 tsp lime zest)",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, smashed",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 2.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lime juice, freshly squeezed",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Thai chili paste (Nam Prik Pao) or tomato paste",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Bring stock to a boil in a saucepan with smashed garlic, ground ginger, lemongrass, and chili flakes. Simmer for 5 minutes.",
+        "Add mushrooms and cherry tomatoes; simmer for 4 minutes.",
+        "Stir in chili paste, fish sauce, and brown sugar, then add prawns and simmer for 2–3 minutes until prawns turn pink and opaque.",
+        "Remove from heat, stir in fresh lime juice, and serve immediately."
+      ]
+    },
+    {
+      "id": "th-07",
+      "title": "Tom Kha Gai (Thai Coconut Chicken Soup)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "15 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Ground ginger",
+        "Ground coriander",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Medium saucepan",
+        "Ladle"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken breast fillets, thinly sliced",
+          "amount": 450,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Coconut milk",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken stock",
+          "amount": 500,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Mushrooms, sliced",
+          "amount": 200,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown onion, cut into wedges",
+          "amount": 0.5,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, smashed",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lime juice",
+          "amount": 2.5,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Simmer chicken stock, garlic, ground ginger, and ground coriander in a saucepan for 5 minutes.",
+        "Pour in coconut milk and add sliced chicken, mushrooms, and onion wedges. Simmer gently for 8 minutes until chicken is cooked through (do not boil vigorously).",
+        "Remove from heat and stir in fish sauce, brown sugar, lime juice, and chili flakes. Serve hot."
+      ]
+    },
+    {
+      "id": "th-08",
+      "title": "Thai Chicken Satay Skewers with Peanut Sauce",
+      "cuisine": "Thai",
+      "prepTime": "20 mins",
+      "cookTime": "12 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Turmeric",
+        "Ground cumin",
+        "Ground coriander",
+        "Ground ginger",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Mixing bowl",
+        "Small saucepan",
+        "Grill pan or BBQ",
+        "Skewers"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, cut into strips",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Coconut milk (divided for marinade and sauce)",
+          "amount": 250,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Smooth peanut butter",
+          "amount": 100,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Lime juice",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cayenne pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Mix 60 ml coconut milk, 1 tbsp soy sauce, 1 minced garlic clove, turmeric, cumin, coriander, ginger, and salt. Toss chicken strips in the marinade for 15 minutes, then thread onto skewers.",
+        "For the peanut sauce, gently simmer remaining coconut milk, peanut butter, remaining soy sauce, brown sugar, lime juice, remaining garlic, and cayenne in a small saucepan for 3 minutes until smooth.",
+        "Cook skewers on a hot grill pan or BBQ for 5–6 minutes per side until charred and cooked through. Serve with warm peanut sauce."
+      ]
+    },
+    {
+      "id": "th-09",
+      "title": "Pad See Ew (Thai Stir-Fried Soy Sauce Noodles)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Black pepper",
+        "Garlic"
+      ],
+      "equipment": [
+        "Wok or large frying pan",
+        "Small bowl",
+        "Tongs"
+      ],
+      "ingredients": [
+        {
+          "name": "Fresh wide flat rice noodles (or soaked dried wide rice noodles)",
+          "amount": 400,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken breast or beef rump, thinly sliced",
+          "amount": 400,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Chinese broccoli (gai lan) or broccolini, chopped",
+          "amount": 200,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Eggs",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Dark soy sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Light soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Oyster sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Whisk dark soy sauce, light soy sauce, oyster sauce, and brown sugar in a small bowl.",
+        "Heat vegetable oil in a wok over high heat. Stir-fry garlic and sliced meat for 3 minutes until browned; push to the side.",
+        "Crack eggs into the wok and scramble lightly, then add broccolini stems and stir-fry for 1 minute.",
+        "Add wide rice noodles, broccolini leaves, sauce mixture, and black pepper. Toss vigorously for 2 minutes until noodles are caramelised and smoky. Serve immediately."
+      ]
+    },
+    {
+      "id": "th-10",
+      "title": "Thai Yellow Chicken Curry (Gaeng Karee)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "25 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Onion",
+        "Turmeric",
+        "Ground cumin",
+        "Ground coriander",
+        "Ground ginger",
+        "Cinnamon"
+      ],
+      "equipment": [
+        "Large deep saucepan",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken thigh fillets, cut into bite-sized pieces",
+          "amount": 600,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Coconut milk",
+          "amount": 400,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken stock",
+          "amount": 150,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Potatoes, peeled and cubed",
+          "amount": 350,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Brown onion, cut into wedges",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Jasmine rice, to serve",
+          "amount": 300,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 2,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground coriander",
+          "amount": 1.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Cinnamon",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat oil in a deep saucepan over medium heat. Sauté onion wedges and garlic for 3 minutes, then bloom turmeric, coriander, cumin, ginger, and cinnamon for 1 minute.",
+        "Add chicken pieces and stir for 3 minutes to coat in the golden spices.",
+        "Add cubed potatoes, coconut milk, and chicken stock. Simmer gently for 18–20 minutes until potatoes are tender and chicken is cooked.",
+        "Season with fish sauce and brown sugar, and serve over jasmine rice."
+      ]
+    },
+    {
+      "id": "th-11",
+      "title": "Thai Pineapple Fried Rice (Khao Pad Sapparod)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Black pepper",
+        "Garlic",
+        "Onion",
+        "Turmeric",
+        "Ground cumin"
+      ],
+      "equipment": [
+        "Wok or large frying pan",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Cooked cold jasmine rice",
+          "amount": 500,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Raw prawns, peeled (or diced chicken)",
+          "amount": 300,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Pineapple chunks (fresh or canned drained)",
+          "amount": 200,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Eggs, lightly beaten",
+          "amount": 2,
+          "unit": "whole",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Brown onion, diced",
+          "amount": 0.5,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Frozen peas",
+          "amount": 80,
+          "unit": "g",
+          "category": "Dairy & Fridge"
+        },
+        {
+          "name": "Cashew nuts, roasted",
+          "amount": 50,
+          "unit": "g",
+          "category": "Pantry"
+        },
+        {
+          "name": "Soy sauce",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 1,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Vegetable oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Turmeric",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Ground cumin",
+          "amount": 0.5,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        },
+        {
+          "name": "Black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Heat 1 tbsp oil in a wok over high heat, scramble the eggs briefly, and set aside.",
+        "Add remaining oil, stir-fry prawns, onion, and garlic for 2 minutes until prawns turn pink.",
+        "Toss in cold jasmine rice, turmeric, cumin, soy sauce, and fish sauce. Stir-fry for 3–4 minutes until heated through and golden.",
+        "Fold in pineapple chunks, peas, scrambled egg, cashews, and black pepper for 1 minute. Serve hot."
+      ]
+    },
+    {
+      "id": "th-12",
+      "title": "Larb Gai (Thai Spiced Minced Chicken Salad)",
+      "cuisine": "Thai",
+      "prepTime": "15 mins",
+      "cookTime": "10 mins",
+      "servings": 4,
+      "spicesUsed": [
+        "Salt",
+        "Garlic",
+        "Onion",
+        "Cayenne pepper / chili flakes"
+      ],
+      "equipment": [
+        "Frying pan",
+        "Mixing bowl",
+        "Wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "name": "Chicken mince",
+          "amount": 500,
+          "unit": "g",
+          "category": "Meat & Seafood"
+        },
+        {
+          "name": "Red onion or shallots, finely sliced",
+          "amount": 1,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Spring onions, thinly sliced",
+          "amount": 3,
+          "unit": "whole",
+          "category": "Produce"
+        },
+        {
+          "name": "Garlic cloves, minced",
+          "amount": 2,
+          "unit": "cloves",
+          "category": "Produce"
+        },
+        {
+          "name": "Fresh coriander and mint leaves, roughly chopped",
+          "amount": 30,
+          "unit": "g",
+          "category": "Produce"
+        },
+        {
+          "name": "Lime juice, freshly squeezed",
+          "amount": 3,
+          "unit": "tbsp",
+          "category": "Produce"
+        },
+        {
+          "name": "Fish sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Brown sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Pantry"
+        },
+        {
+          "name": "Chicken stock or water",
+          "amount": 60,
+          "unit": "ml",
+          "category": "Pantry"
+        },
+        {
+          "name": "Cos lettuce leaves, to serve",
+          "amount": 8,
+          "unit": "leaves",
+          "category": "Produce"
+        },
+        {
+          "name": "Chili flakes",
+          "amount": 1,
+          "unit": "tsp",
+          "category": "Spice Cupboard"
+        }
+      ],
+      "steps": [
+        "Place chicken mince, garlic, and chicken stock in a frying pan over medium-high heat. Cook for 6–7 minutes, breaking up lumps finely until chicken is cooked and juicy.",
+        "Remove from heat and stir in lime juice, fish sauce, brown sugar, and chili flakes.",
+        "Fold through sliced red onion, spring onions, and fresh herbs.",
+        "Serve warm spooned into crisp cos lettuce cups alongside steamed jasmine rice."
+      ]
+    }
+  ]
+}
