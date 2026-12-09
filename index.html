@@ -1030,17 +1030,28 @@
       const map = new Map();
       selectedRecipes.forEach(r => {
         r.ingredients.forEach(ing => {
-          const key = `${ing.name.toLowerCase()}|${ing.unit.toLowerCase()}|${ing.category}`;
+          const normName = String(ing.name || "Ingredient").trim().replace(/\s+/g, " ");
+          const lowerName = normName.toLowerCase();
+          const normCat = normalizeCategory(ing.category);
+          const { unit: baseUnit, multiplier } = normalizeMetricUnit(ing.unit);
+          const scaledAmount = (Number(ing.amount) || 0) * multiplier;
+          const key = `${lowerName}|${baseUnit}|${normCat.toLowerCase()}`;
+
           if (!map.has(key)) {
             map.set(key, {
               key,
-              name: ing.name,
+              name: normName,
               amount: 0,
-              unit: ing.unit,
-              category: ing.category
+              unit: baseUnit,
+              category: normCat,
+              recipes: []
             });
           }
-          map.get(key).amount += Number(ing.amount) || 0;
+          const entry = map.get(key);
+          entry.amount += scaledAmount;
+          if (!entry.recipes.includes(r.title)) {
+            entry.recipes.push(r.title);
+          }
         });
       });
 
@@ -1082,15 +1093,52 @@
       listContainer.innerHTML = html;
     }
 
+    function normalizeMetricUnit(rawUnit) {
+      const u = String(rawUnit || "g").trim().toLowerCase();
+      if (u === "kg" || u === "kilogram" || u === "kilograms") {
+        return { unit: "g", multiplier: 1000 };
+      }
+      if (u === "g" || u === "gram" || u === "grams") {
+        return { unit: "g", multiplier: 1 };
+      }
+      if (u === "l" || u === "litre" || u === "litres" || u === "liter" || u === "liters") {
+        return { unit: "ml", multiplier: 1000 };
+      }
+      if (u === "ml" || u === "millilitre" || u === "millilitres" || u === "milliliter" || u === "milliliters") {
+        return { unit: "ml", multiplier: 1 };
+      }
+      if (u === "tablespoon" || u === "tablespoons" || u === "tbs" || u === "tbsp") {
+        return { unit: "tbsp", multiplier: 1 };
+      }
+      if (u === "teaspoon" || u === "teaspoons" || u === "tsp") {
+        return { unit: "tsp", multiplier: 1 };
+      }
+      return { unit: rawUnit || "g", multiplier: 1 };
+    }
+
+    function normalizeCategory(rawCat) {
+      const c = String(rawCat || "Other").trim();
+      const lower = c.toLowerCase();
+      if (lower === "produce" || lower === "vegetables" || lower === "fruit") return "Produce";
+      if (lower === "meat & seafood" || lower === "meat" || lower === "seafood") return "Meat & Seafood";
+      if (lower === "dairy & fridge" || lower === "dairy" || lower === "fridge") return "Dairy & Fridge";
+      if (lower === "bakery" || lower === "bread") return "Bakery";
+      if (lower === "pantry") return "Pantry";
+      if (lower === "spice cupboard" || lower === "spices" || lower === "herbs & spices") return "Spice Cupboard";
+      return c || "Other";
+    }
+
     function formatAmount(amount, unit) {
       const num = Number(amount) || 0;
-      if (unit === "g" && num >= 1000) {
-        return `${+(num / 1000).toFixed(2)} kg`;
+      const { unit: baseUnit, multiplier } = normalizeMetricUnit(unit);
+      const val = num * multiplier;
+      if (baseUnit === "g" && val >= 1000) {
+        return `${+(val / 1000).toFixed(2)} kg`;
       }
-      if (unit === "ml" && num >= 1000) {
-        return `${+(num / 1000).toFixed(2)} L`;
+      if (baseUnit === "ml" && val >= 1000) {
+        return `${+(val / 1000).toFixed(2)} L`;
       }
-      return `${+num.toFixed(2)} ${unit}`;
+      return `${+val.toFixed(2)} ${baseUnit}`;
     }
 
     function toggleGroceryCheck(encodedKey) {
