@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Spice Kitchen" />
   <title>Spice Cupboard Kitchen — Weekly Planner & Grocery List</title>
@@ -611,7 +610,7 @@
 
   <header>
     <div class="brand">
-      <h1>Spice Cupboard Kitchen v1</h1>
+      <h1>Spice Cupboard Kitchen</h1>
       <p id="subtitleCount">Italian, Greek, Australian &amp; Thai meals &bull; 100% Metric</p>
     </div>
     <div class="header-actions">
@@ -1125,16 +1124,14 @@
 
       const lines = ["WEEKLY MEAL PLAN:", ...selectedRecipes.map(r => `- ${r.title}`), "", "GROCERY LIST:"];
       document.querySelectorAll(".grocery-group").forEach(group => {
-        lines.push(`
-[${group.querySelector("h4").textContent}]`);
+        lines.push(`\n[${group.querySelector("h4").textContent}]`);
         group.querySelectorAll(".grocery-item span").forEach(item => {
           lines.push(`- ${item.textContent}`);
         });
       });
 
       try {
-        await navigator.clipboard.writeText(lines.join("
-"));
+        await navigator.clipboard.writeText(lines.join("\n"));
         const btn = document.getElementById("copyListBtn");
         btn.textContent = "Copied!";
         setTimeout(() => (btn.textContent = "Copy List"), 2000);
